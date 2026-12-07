@@ -1,0 +1,61 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zam Zam Publishers</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--parchment); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .brand { fill:var(--zamzam-green); }
+  .deep { fill:var(--zamzam-green-900); }
+  .gold { fill:var(--gold); }
+  .tint { fill:var(--sand); }
+  .cres { fill:var(--crescent-yellow); }
+  .star { fill:none; stroke:var(--parchment); stroke-width:2; opacity:.35; }
+  .star.on-tint { stroke:var(--zamzam-green); opacity:.5; }
+  .blk { rx:var(--radius-md); }
+  .big { rx:var(--radius-lg); }
+  .words { position:absolute; left:var(--space-12); bottom:var(--space-8); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-size:72px; line-height:.95; font-weight:700; letter-spacing:-.01em; color:var(--zamzam-green-900); }
+  .tag { margin:var(--space-3) 0 0 2px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      zamzam-green 208×272 slab bled off the top (the logo green, largest) · zamzam-green-900 176×176 bled off the right · sand 176×80 tint · gold 80×80 · crescent-yellow 32×32 disc once (the logo's crescent) — ≈38% of 960×288
+  arrangement one tall emblem-green slab with satellites, like the logo's rounded emblem beside its wordmark; space-4 gutters, bottoms on one line space-8 above the edge
+  pattern     literal motif: the 8-point khatam star (two squares at 45°) from the house book covers, 9 stars at a space-16 pitch cut into the slab and deep block, 2 on the sand tint
+  scales      sides in space-4 multiples; gutters space-4; pitch space-16; corners radius-md, slab radius-lg, disc rx half its side
+-->
+<rect class="brand big" x="16" y="-16" width="208" height="272" rx="20"/>
+<rect class="deep blk" x="240" y="-16" width="256" height="176" rx="10"/>
+<rect class="tint blk" x="240" y="176" width="160" height="80" rx="10"/>
+<rect class="gold blk" x="416" y="176" width="80" height="80" rx="10"/>
+<rect class="cres" x="176" y="208" width="32" height="32" rx="16"/>
+<g class="star"><rect x="44" y="28" width="32" height="32"/><rect x="44" y="28" width="32" height="32" transform="rotate(45 60 44)"/></g>
+<g class="star"><rect x="108" y="28" width="32" height="32"/><rect x="108" y="28" width="32" height="32" transform="rotate(45 124 44)"/></g>
+<g class="star"><rect x="172" y="28" width="32" height="32"/><rect x="172" y="28" width="32" height="32" transform="rotate(45 188 44)"/></g>
+<g class="star"><rect x="44" y="92" width="32" height="32"/><rect x="44" y="92" width="32" height="32" transform="rotate(45 60 108)"/></g>
+<g class="star"><rect x="108" y="92" width="32" height="32"/><rect x="108" y="92" width="32" height="32" transform="rotate(45 124 108)"/></g>
+<g class="star"><rect x="44" y="156" width="32" height="32"/><rect x="44" y="156" width="32" height="32" transform="rotate(45 60 172)"/></g>
+<g class="star"><rect x="284" y="44" width="32" height="32"/><rect x="284" y="44" width="32" height="32" transform="rotate(45 300 60)"/></g>
+<g class="star"><rect x="348" y="44" width="32" height="32"/><rect x="348" y="44" width="32" height="32" transform="rotate(45 364 60)"/></g>
+<g class="star"><rect x="412" y="44" width="32" height="32"/><rect x="412" y="44" width="32" height="32" transform="rotate(45 428 60)"/></g>
+<g class="star on-tint"><rect x="268" y="200" width="32" height="32"/><rect x="268" y="200" width="32" height="32" transform="rotate(45 284 216)"/></g>
+<g class="star on-tint"><rect x="332" y="200" width="32" height="32"/><rect x="332" y="200" width="32" height="32" transform="rotate(45 348 216)"/></g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Zam Zam<br>Publishers</h1>
+<p class="tag">Authentic Islamic books in Urdu, Arabic and English, since 1992.</p>
+</div>
+</div>
+</body>
+</html>
