@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zam Zam December Calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an agency content plan the client reads and signs off
+   IDEA a printed Islamic wall planner: Gregorian days with the Hijri date beneath, campaign ribbons running across the weeks
+   PICTURE the planner grid itself, Dec 10–31, every post sitting in its day as a coloured slip
+   COLOUR Zam Zam design system: parchment ground, deep green ink, brand green, gold, sale red
+   TYPE Roboto Slab (echoes the logo) + Inter; Nastaliq for the Urdu line
+   LAYOUT laptop: title row, campaign ribbon strip, planner left + day sheet right; phone: title, planner with dots, day sheet, schedule */
+:root{color-scheme:light dark;--bg:light-dark(#faf7ef,#0f1f1b);--card:light-dark(#ffffff,#16302a);--sand:light-dark(#eee7d3,#1d3a33);--ink:light-dark(#1b2420,#f1ede2);--mut:light-dark(#55615c,#b9c4be);--line:light-dark(#dcd4bf,#2c4a42);--deep:light-dark(#1f4a42,#e4f0ec);--g7:light-dark(#2e6b60,#8fd0c0);--focus:light-dark(#1f4a42,#fff685)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Roboto Slab",Rockwell,Georgia,serif;color:var(--deep);letter-spacing:-.01em;line-height:1.1;margin:0}
+.band{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:#1f4a42;color:#faf7ef;padding-bottom:28px}
+header h1{color:#faf7ef;font-size:clamp(32px,4.4vw,48px);text-wrap:balance}
+.top{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end}
+.lede{max-width:640px;color:#e4f0ec;margin:10px 0 0}
+.urdu{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;font-size:20px;line-height:2.1;color:#fff685;margin:0}
+.figs{display:flex;gap:28px;flex-wrap:wrap}
+.fig1 b{display:block;font:700 34px/1 "Roboto Slab",serif;color:#f4c430}
+.fig1 span{font-size:14px;color:#e4f0ec}
+.ribbons{display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:3px;margin-top:26px}
+.rib{border-radius:6px;padding:6px 10px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dayscale{display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:3px;margin-top:6px;font-size:12px;color:#b9c4be}
+.c-launch{background:#3b8476;color:#fff}
+.c-ramadan{background:#e4f0ec;color:#1f4a42}
+.c-kids{background:#f4c430;color:#1b2420}
+.c-year{background:#b3362b;color:#fff}
+.c-always{background:#eee7d3;color:#1b2420}
+.c-store{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--mut)}
+.c-pause{background:#55615c;color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.chip{font:600 14px/1 Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--deep);color:var(--bg);border-color:var(--deep)}
+.chip i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.chip:focus-visible,.day:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.sep{width:1px;height:28px;background:var(--line);margin:0 4px}
+.main{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:24px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{font-size:13px;font-weight:600;color:var(--mut);padding:0 4px 4px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:132px;padding:8px;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.day.out{background:transparent;border-style:dashed;cursor:default;opacity:.55}
+.day.sel{border:2px solid var(--deep);padding:7px}
+.day .n{display:flex;justify-content:space-between;align-items:baseline;gap:4px}
+.day .n b{font:700 20px/1 "Roboto Slab",serif;color:var(--deep)}
+.day .n small{font-size:12px;color:var(--mut);white-space:nowrap}
+.day .tag{font-size:12px;font-weight:600;color:var(--g7);line-height:1.25}
+.slip{font-size:12px;line-height:1.25;border-radius:5px;padding:3px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dots{display:none;gap:3px;flex-wrap:wrap}
+.dots i{width:9px;height:9px;border-radius:50%}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;position:sticky;top:16px}
+.sheet h2{font-size:26px}
+.sheet .sub{color:var(--mut);font-size:14px;margin:4px 0 14px}
+.note{background:var(--sand);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.post{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:6px}
+.post:first-of-type{border-top:0}
+.ph{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pill{font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.time{font-weight:700;font-size:14px;color:var(--deep);white-space:nowrap}
+.post h3{font-size:18px}
+.post p{margin:0;font-size:15px}
+.meta{font-size:13px;color:var(--mut)}
+.meta a{color:var(--g7)}
+.flag{font-size:12px;font-weight:700;color:#b3362b}
+:root[data-theme=dark] .flag{color:#ff9d92}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .flag{color:#ff9d92}}
+.camps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.camp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:8px;align-content:start}
+.camp .sw{height:10px;border-radius:5px}
+.camp h3{font-size:20px}
+.camp p{margin:0;font-size:15px}
+.camp ul{margin:0;padding-left:18px;font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mut);border-bottom:1.5px solid var(--line);padding:8px 10px;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+td.d{white-space:nowrap;font-weight:600}
+.sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px}
+.sechead h2{font-size:clamp(26px,3vw,34px)}
+.btn{font:700 15px/1 Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:#2e6b60;color:#fff;cursor:pointer}
+.small{font-size:13px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.kpis div{background:var(--sand);border-radius:12px;padding:14px}
+.kpis b{display:block;color:var(--deep)}
+footer{color:var(--mut);font-size:13px}
+@media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.sheet{position:static}}
+@media(max-width:700px){.day{min-height:68px;padding:6px}.day.sel{padding:5px}.slip,.day .tag{display:none}.dots{display:flex}.day .n b{font-size:16px}.day .n small{display:none}.ribbons,.dayscale{display:none}.mob-rib{display:grid!important}}
+.mob-rib{display:none;gap:6px;margin-top:20px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mut);text-align:left;flex:none}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<div class="top">
+<div>
+<h1>Zam Zam Publishers · December content calendar</h1>
+<p class="lede">10–31 December 2026 across Instagram, Facebook, TikTok, YouTube, WhatsApp, LinkedIn, Pinterest and the online store. Four campaigns lead into Ramadan 1448, which begins around 8 February.</p>
+<p class="urdu">رجب سے رمضان تک — مطالعے کا سفر</p>
+</div>
+<div class="figs" id="figs"></div>
+</div>
+<div class="ribbons" id="ribbons"></div>
+<div class="dayscale" id="dayscale"></div>
+<div class="mob-rib" id="mobrib"></div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<div class="tools" id="tools" aria-label="Filters"></div>
+<div class="main">
+<div>
+<div class="grid" id="grid"></div>
+<p class="small">Hijri dates are approximate: 1 Rajab 1448 is expected on Friday 11 December, subject to moon sighting in Pakistan. Times are Pakistan time (PKT).</p>
+</div>
+<aside class="sheet" id="sheet" aria-live="polite"></aside>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--sand)">
+<div class="wrap">
+<div class="sechead"><h2>Four campaigns, one road to Ramadan</h2></div>
+<div class="camps" id="camps"></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="sechead">
+<div><h2>Full schedule</h2><p class="small" id="count"></p></div>
+<button class="btn" id="copy" type="button">Copy as CSV for Sheets</button>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Time</th><th>Channel</th><th>Campaign</th><th>Format</th><th>Post</th><th>Mockup</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<div class="sechead"><h2>What we will measure</h2></div>
+<div class="kpis">
+<div><b>Store</b>Orders and revenue from social (UTM links), Deal of the Week sell-through, bundle orders, average order value against the Rs 3,000 free-delivery line.</div>
+<div><b>Social</b>Reach, saves and shares per post; story poll votes; reel watch-through; follower growth per channel.</div>
+<div><b>WhatsApp</b>Broadcast read rate, chats started, orders closed in chat.</div>
+<div><b>Export</b>LinkedIn enquiries and Ramadan stock orders from overseas bookstores.</div>
+</div>
+<p class="small" style="margin-top:16px">Prices, discounts, review text and bundle contents marked "[confirm]" need client sign-off. Every post with Quran, hadith or du'a text goes to the client for written approval before publishing. Mockups: the Zam Zam social media mockup board.</p>
+</div>
+</section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">Prepared for Zam Zam Publishers, Urdu Bazaar, Karachi · Built on the Zam Zam design system · December 2026</div></footer>
+
+<script>
+{
+const BOARD='https://claude.ai/artifact/RuG2SBimmwW6bavS1Fugxj#artboard-';
+const C={
+launch:{n:'Fresh Feed Launch',c:'c-launch',sw:'#3b8476',from:10,to:13,d:'Introduce the new visual identity across every channel: same trusted books since 1992, a cleaner, more consistent feed.',b:['New avatar, covers and store announcement bar on day one','Brand statement and a "do you like it?" poll','No discounts: the new look is the news']},
+ramadan:{n:'Road to Ramadan',c:'c-ramadan',sw:'#1f4a42',from:11,to:24,d:'Rajab opens the two-month countdown to Ramadan. Position Zam Zam as the place to plan Ramadan reading: tafsir, du’a and Islahi books, plus early stock orders for overseas bookstores.',b:['"Road to Ramadan" collection on the store','Reading-list carousel, new arrival, du’a highlight, YouTube review','LinkedIn push for export Ramadan orders']},
+kids:{n:'Winter Break with Little Believers',c:'c-kids',sw:'#f4c430',from:18,to:31,d:'Schools close for winter break in the second half of December. Help parents pick the right book for each age and keep children reading.',b:['Books by age (1–3, 3–5, 6–12, teens)','Read-along reel, poll and Pinterest pin','Winter Break bundles [confirm contents and price]']},
+year:{n:'Best of 2026 · Year-End Sale',c:'c-year',sw:'#b3362b',from:26,to:31,d:'Close the year with a bestseller-led sale and a thank-you to customers and partner bookstores. Reflective tone, no New Year party themes.',b:['"SALE NOW LIVE" bar and sale prices from 26 Dec [confirm %]','Top-10 bestsellers carousel from store data','Sale ends 31 Dec at 11:59 pm; thank-you post']},
+always:{n:'Always on',c:'c-always',sw:'#eee7d3',d:'Weekly rhythm: Deal of the Week every Monday (with WhatsApp broadcast), Jumu’ah reminder every Friday, reviews, ordering help and free-delivery reminders.',b:['Deal of the Week: Mon 14, 21, 28','Jumu’ah reminder: Fri 11, 18, 25','Real customer reviews only']}
+};
+const CH=['Instagram','Facebook','TikTok','YouTube','WhatsApp','LinkedIn','Pinterest','Store'];
+const P=[
+[10,'10:00','store','Store','Store setup','Switch to the new identity','Upload the new avatar to every channel, the new Facebook and LinkedIn covers, and the green "Free delivery over Rs 3,000" announcement bar.',''],
+[10,'20:00','launch','Instagram, Facebook','Feed 1080×1350','Unlock a Universe of Knowledge','Brand statement: same trusted Islamic books since 1992, now with a fresh look. Caption in English and Urdu.','Feed-BrandStatement'],
+[10,'13:00','launch','Instagram, Facebook','Story','Our new look: do you like it?','Poll story showing the new feed. Options: "Love it" / "Show me more".','Story-Poll'],
+[11,'13:00','always','Instagram, Facebook, WhatsApp','Feed 1080×1350','Jumu’ah reminder','Short hadith from a Zam Zam title, with source. No prices or CTA in the image.','Feed-Hadith','approval'],
+[11,'21:00','ramadan','Instagram, Facebook','Feed 1080×1350','Rajab has begun: two months to Ramadan','Greeting-style post: start your Ramadan reading now. Links to the Road to Ramadan collection in the caption.','Feed-EidMubarak','approval'],
+[11,'11:00','store','Store','Store setup','Publish "Road to Ramadan" collection','Tafsir, du’a, Islahi and Quran titles in one collection with its own banner. UTM links ready for every post.',''],
+[12,'20:00','ramadan','Instagram, Facebook','Feed 1080×1350','New Arrival: The Best of Stories','Tafsir of Surah Yusuf by Moulana Hoosen Loonat. Cover on parchment, English. Boost this post [confirm budget].','Feed-NewArrival','boost'],
+[12,'18:00','ramadan','TikTok, Instagram, YouTube','Reel / Short','Flip through The Best of Stories','15–20 sec flip-through, hands only, page-turn sounds, no music.','Reel-Cover'],
+[13,'20:00','ramadan','Instagram, Facebook','Carousel 3 slides','Your Ramadan reading list, starting in Rajab','Five titles to begin now, one per slide, with language and format. Save-worthy.','Carousel-1'],
+[13,'11:00','ramadan','LinkedIn','Banner + post','Overseas bookstores: plan Ramadan stock now','Export push: place Ramadan 1448 orders by [confirm date] to receive stock before Sha’ban. Wholesale contact in post.','LinkedInBanner'],
+[14,'19:00','always','Instagram, Facebook, WhatsApp','Feed 1080×1350','Deal of the Week: 200 Reminders for Muslim Teenagers','Rs 1,440 this week [confirm original price]. WhatsApp broadcast with order link.','Feed-DealOfWeek'],
+[14,'10:00','store','Store','Store setup','Deal of the Week price + homepage block','Set the deal price Mon 00:00 to Sun 23:59 and feature it on the homepage.',''],
+[15,'20:00','ramadan','Instagram, Facebook','Feed 1080×1350','Product Highlight: Munajat-e-Maqbool','Pocket 4-colour edition, Rs 520. Daily du’a companion for Rajab, Sha’ban and Ramadan.','Feed-ProductHighlight'],
+[15,'13:00','always','Instagram, Facebook','Story','Order in 3 easy steps','Pick, message us on WhatsApp, delivered to your door. Pin to Highlights as "How to order".','Story-HowToOrder'],
+[16,'','pause','All channels','No promotion','Pause: APS Peshawar anniversary','No sale, deal or boosted posts today; pause paid ads. Optional plain remembrance post with du’a, only if the client approves.','','approval'],
+[17,'20:00','always','Instagram, Facebook','Feed 1080×1350','What our readers say','A real customer review, with permission [confirm review].','Feed-Testimonial'],
+[17,'13:00','always','Facebook, Instagram','Feed 1080×1350','Dars-e-Nizami collection','112 curriculum titles for students and teachers; madrasa and bulk orders welcome.','Feed-DarsNizami'],
+[18,'13:00','always','Instagram, Facebook, WhatsApp','Feed 1080×1350','Jumu’ah reminder','Hadith from a Zam Zam title, with source.','Feed-Hadith','approval'],
+[18,'11:00','store','Store','Store setup','Build Winter Break collection and bundles','Shop-by-age collection (1–3, 3–5, 6–12, teens) and two bundles [confirm contents and price].',''],
+[18,'17:00','kids','Instagram, Facebook','Story','Winter break is here: what are your kids reading?','Poll story: "Stories" / "Quran & Qaida". Teases tomorrow’s campaign.','Story-Poll'],
+[19,'20:00','kids','Instagram, Facebook','Feed 1080×1350','The right book for every age','Campaign launch: four age groups, 154 children’s titles. Boost [confirm budget].','Feed-LittleBelievers','boost'],
+[20,'18:00','kids','TikTok, Instagram, YouTube','Reel / Short','Read-along: Moral Stories for Young Believers','One short story read aloud over the pages, hands only, no faces.','Reel-Cover'],
+[20,'12:00','kids','Pinterest','Pin 1000×1500','Islamic books for young readers','Pin linking to the shop-by-age collection.','Pinterest-Pin'],
+[21,'19:00','kids','Instagram, Facebook, WhatsApp','Feed 1080×1350','Deal of the Week: Moral Stories for Young Believers','Rs 1,040 this week [confirm original price]. WhatsApp broadcast.','Feed-DealOfWeek'],
+[22,'20:00','kids','Instagram, Facebook','Feed 1080×1350','Winter Break Bundle','Three books for ages 3–5 or 6–12 at a bundle price [confirm].','Feed-BundleDeal'],
+[22,'13:00','ramadan','Instagram, Facebook','Story','About 7 weeks to Ramadan','Countdown sticker to 1 Ramadan, linking to the Road to Ramadan collection. No sale.','Story-RamadanSale'],
+[23,'20:00','always','Instagram, Facebook, LinkedIn','Feed 1080×1350','Printing Islamic books since 1992','Behind the press: real photo of printing or packing, hands only.','Feed-BehindPress'],
+[23,'17:00','ramadan','YouTube','Video + thumbnail','Book review: The Best of Stories','5–8 minute walk-through of the book, chapter by chapter. Cut 2 Shorts from it.','YouTubeThumb'],
+[24,'20:00','always','Instagram, Facebook','Feed 1080×1350','Free delivery over Rs 3,000','Reminder plus courier note: 25 Dec is a public holiday, orders dispatch on 26 Dec.','Feed-FreeDelivery'],
+[24,'10:00','store','Store','Store setup','Holiday dispatch notice','Announcement bar: "Orders placed 24–25 Dec dispatch on 26 Dec."',''],
+[25,'13:00','always','Instagram, Facebook, WhatsApp','Feed 1080×1350','Jumu’ah reminder','Hadith from a Zam Zam title, with source.','Feed-Hadith','approval'],
+[25,'19:00','always','Instagram, Facebook, LinkedIn','Feed 1080×1350','Quaid-e-Azam Day','Respectful national-day post from Karachi, the Quaid’s city. No selling.','Feed-BrandStatement','approval'],
+[26,'10:00','store','Store','Store setup','Year-end sale goes live','Sale prices on bestsellers [confirm %], red "SALE NOW LIVE" bar, sale collection.',''],
+[26,'20:00','year','Instagram, Facebook, WhatsApp','Feed 1080×1350','Best of 2026: year-end sale','Bestsellers up to [confirm]% off until 31 Dec. Boost [confirm budget].','Feed-BundleDeal','boost'],
+[26,'14:00','year','Instagram, Facebook','Story','Sale ends in 5 days','Countdown sticker to 31 Dec 23:59.','Story-RamadanSale'],
+[27,'20:00','year','Instagram, Facebook','Carousel 3 slides','Your top 10 books of 2026','Bestsellers from store data, one or two per slide, each with its sale price.','Carousel-1'],
+[28,'19:00','year','Instagram, Facebook, WhatsApp','Feed 1080×1350','Deal of the Week: Noorani Qaidah','Rs 50 each, ideal for whole classes and madrasas [confirm bulk price]. WhatsApp broadcast.','Feed-DealOfWeek'],
+[28,'11:00','year','LinkedIn','Post','Thank you to our partner bookstores','Thank you to stores in 12+ countries; reminder about Ramadan stock deadlines.','LinkedInBanner'],
+[29,'18:00','year','TikTok, Instagram','Reel','Packing the last orders of 2026','Behind-the-scenes packing reel, hands only, with "sale ends Thursday".','Reel-Cover'],
+[29,'13:00','year','Instagram, Facebook','Story','Your most-read book this year?','Poll story; reshare answers the next day.','Story-Poll'],
+[30,'20:00','year','Instagram, Facebook, WhatsApp','Feed 1080×1350','Last chance: sale ends tomorrow','Final reminder with three top sale titles.','Feed-DealOfWeek'],
+[31,'19:00','year','Instagram, Facebook, LinkedIn','Feed 1080×1350','Jazakum Allahu khairan for 2026','Thank-you post to readers and partners. Reflective, no New Year party themes.','Feed-BrandStatement'],
+[31,'23:59','store','Store','Store setup','End sale, reset store','Revert prices, return the bar to "Free delivery over Rs 3,000", archive sale collection.','']
+].map(([d,t,camp,ch,fmt,title,body,ref,flag],i)=>({i,d,t,camp,ch,fmt,title,body,ref,flag:flag||''}));
+const HI=d=>d===10?'≈ 30 Jumada II':'≈ '+(d-10)+' Rajab';
+const DAY=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const dow=d=>new Date(2026,11,d).getDay();
+const TAG={11:'1 Rajab',16:'APS anniversary',25:'Quaid-e-Azam Day'};
+const camCls=k=>k==='store'?'c-store':k==='pause'?'c-pause':C[k].c;
+const camName=k=>k==='store'?'Store task':k==='pause'?'Pause':C[k].n;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+let fCamp='all',fCh='all',sel=10;
+const vis=p=>(fCamp==='all'||p.camp===fCamp)&&(fCh==='all'||p.ch.includes(fCh));
+const byTime=(a,b)=>(a.t||'99').localeCompare(b.t||'99');
+
+const posts=P.filter(p=>p.camp!=='store'&&p.camp!=='pause').length;
+document.getElementById('figs').innerHTML=[[posts,'posts and stories'],[P.filter(p=>p.camp==='store').length,'store tasks'],[4,'campaigns']].map(([n,l])=>`<div class="fig1"><b>${n}</b><span>${l}</span></div>`).join('');
+const ribRow=(k)=>`<div class="rib ${C[k].c}" style="grid-column:${C[k].from-9} / ${C[k].to-8}">${C[k].n} · ${C[k].from}–${C[k].to} Dec</div>`;
+document.getElementById('ribbons').innerHTML=['launch','ramadan','kids','year'].map(ribRow).join('');
+document.getElementById('dayscale').innerHTML=Array.from({length:22},(_,i)=>`<span>${i+10}</span>`).join('');
+document.getElementById('mobrib').innerHTML=['launch','ramadan','kids','year'].map(k=>`<div class="rib ${C[k].c}">${C[k].n} · ${C[k].from}–${C[k].to} Dec</div>`).join('');
+
+const tools=document.getElementById('tools');
+const drawTools=()=>{
+tools.innerHTML=[['all','All campaigns','']].concat(Object.keys(C).map(k=>[k,C[k].n,C[k].sw]),[['store','Store tasks','']]).map(([k,n,sw])=>`<button class="chip" type="button" data-camp="${k}" aria-pressed="${fCamp===k}">${sw?`<i style="background:${sw}"></i>`:''}${n}</button>`).join('')+'<span class="sep"></span>'+['all'].concat(CH).map(c=>`<button class="chip" type="button" data-ch="${c}" aria-pressed="${fCh===c}">${c==='all'?'All channels':c}</button>`).join('');
+};
+tools.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.camp)fCamp=b.dataset.camp;if(b.dataset.ch)fCh=b.dataset.ch;render();});
+
+const grid=document.getElementById('grid');
+const drawGrid=()=>{
+let h=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>`<div class="dow">${d}</div>`).join('');
+for(let d=7;d<=34;d++){
+const inR=d>=10&&d<=31;const label=d>31?d-31:d;
+if(!inR){h+=`<div class="day out" aria-hidden="true"><div class="n"><b>${label}</b></div></div>`;continue;}
+const ps=P.filter(p=>p.d===d&&vis(p)).sort(byTime);
+h+=`<button class="day${d===sel?' sel':''}" type="button" data-d="${d}" aria-label="${DAY[dow(d)]} ${d} December, ${ps.length} items"><span class="n"><b>${d}</b><small>${d===10?'30 Jum II':(d-10)+' Rajab'}</small></span>${TAG[d]?`<span class="tag">${TAG[d]}</span>`:''}${ps.slice(0,4).map(p=>`<span class="slip ${camCls(p.camp)}">${esc(p.title)}</span>`).join('')}${ps.length>4?`<span class="small">+${ps.length-4} more</span>`:''}<span class="dots">${ps.map(p=>`<i class="${camCls(p.camp)}"></i>`).join('')}</span></button>`;
+}
+grid.innerHTML=h;
+};
+grid.addEventListener('click',e=>{const b=e.target.closest('button.day');if(!b)return;sel=+b.dataset.d;render();if(innerWidth<980)document.getElementById('sheet').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});
+
+const link=r=>r?`<a href="${BOARD}${r}">Mockup: ${r.replace(/-/g,' ')}</a>`:'';
+const drawSheet=()=>{
+const ps=P.filter(p=>p.d===sel&&vis(p)).sort(byTime);
+const all=P.filter(p=>p.d===sel).length;
+document.getElementById('sheet').innerHTML=`<h2>${DAY[dow(sel)]} ${sel} December</h2><p class="sub">${HI(sel)} 1448${TAG[sel]?' · '+TAG[sel]:''}</p>${sel===16?'<div class="note">A day of national mourning. Keep the feed quiet and pause paid ads.</div>':''}${sel===25?'<div class="note">Public holiday: couriers closed, orders dispatch on 26 December.</div>':''}${ps.length?ps.map(p=>`<div class="post"><div class="ph"><span class="time">${p.t||'All day'}</span><span class="pill ${camCls(p.camp)}">${camName(p.camp)}</span>${p.flag==='approval'?'<span class="flag">Needs client approval</span>':''}${p.flag==='boost'?'<span class="flag" style="color:var(--g7)">Paid boost</span>':''}</div><h3>${esc(p.title)}</h3><p>${esc(p.body)}</p><div class="meta">${esc(p.ch)} · ${esc(p.fmt)}${p.ref?' · '+link(p.ref):''}</div></div>`).join(''):`<p class="small">${all?'Nothing on this day matches the filters.':'No posts planned.'}</p>`}`;
+};
+
+document.getElementById('camps').innerHTML=Object.keys(C).map(k=>{const c=C[k];const n=P.filter(p=>p.camp===k).length;return `<div class="camp"><div class="sw" style="background:${c.sw}"></div><h3>${c.n}</h3><span class="small">${c.from?c.from+'–'+c.to+' December · ':''}${n} items</span><p>${c.d}</p><ul>${c.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;}).join('');
+
+const drawRows=()=>{
+const ps=P.filter(vis).sort((a,b)=>a.d-b.d||byTime(a,b));
+document.getElementById('count').textContent=`${ps.length} of ${P.length} items shown`;
+document.getElementById('rows').innerHTML=ps.map(p=>`<tr><td class="d" data-l="Date">${DAY[dow(p.d)]} ${p.d} Dec</td><td data-l="Time">${p.t||'All day'}</td><td data-l="Channel">${esc(p.ch)}</td><td data-l="Campaign"><span class="pill ${camCls(p.camp)}">${camName(p.camp)}</span></td><td data-l="Format">${esc(p.fmt)}</td><td data-l="Post"><b>${esc(p.title)}</b><br><span class="small">${esc(p.body)}</span></td><td data-l="Mockup">${p.ref?link(p.ref):''}</td></tr>`).join('');
+};
+
+document.getElementById('copy').addEventListener('click',async e=>{
+const q=s=>'"'+String(s).replace(/"/g,'""')+'"';
+const csv=['Date,Day,Time,Channel,Campaign,Format,Post,Details,Mockup,Flag'].concat(P.slice().sort((a,b)=>a.d-b.d||byTime(a,b)).map(p=>[`2026-12-${p.d}`,DAY[dow(p.d)],p.t,p.ch,camName(p.camp),p.fmt,p.title,p.body,p.ref?BOARD+p.ref:'',p.flag].map(q).join(','))).join('\n');
+try{await navigator.clipboard.writeText(csv);e.target.textContent='Copied. Paste into Sheets';}catch(err){e.target.textContent='Copy blocked by browser';}
+setTimeout(()=>{e.target.textContent='Copy as CSV for Sheets';},2500);
+});
+
+const render=()=>{drawTools();drawGrid();drawSheet();drawRows();};
+render();
+}
+</script>
+</body>
+</html>
