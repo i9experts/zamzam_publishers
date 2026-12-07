@@ -46,7 +46,7 @@ Zam Zam speaks like a respected family bookseller in Urdu Bazaar: knowledgeable,
 ## 3. Visual foundations
 
 ### Colour
-The palette comes from the logo (**zamzam-green** `#3b8476` and **crescent-yellow** `#fff402`) and the house cover style (parchment, sand, deep green).
+The palette comes from the master logo file (**zamzam-green** `#3b8476` and **crescent-yellow** `#fff685`) and the house cover style (parchment, sand, deep green).
 
 | Role | Token | Rule |
 |---|---|---|
@@ -81,12 +81,12 @@ Rules: one display line plus one support line per post. Urdu text is never small
 - **People:** hands holding books, open pages and flat lays are fine. Faces only with client approval *[confirm]*.
 
 ## 4. Logo
-See **Assets → Logos**.
-- **Full lockup** (emblem, wordmark and "Book Sellers & Exporters") for the website header, invoices and export catalogues.
-- **Emblem only** for social avatars, favicons, watermarks and the bottom corner of posts.
-- Clear space = the height of the "Z" in the wordmark on all sides. Minimum size: emblem 32px, full lockup 160px wide.
-- Allowed on parchment, white or sand only. On green grounds use the emblem inside a parchment rounded square. **Don't** recolour, stretch, add effects, or put it over busy photos.
-- *[confirm]* Ask the client for a vector (SVG or AI) master and a single-colour version. Only the raster logo was available.
+See **Assets → Logos**. The master is the client's Illustrator file (`zamzam-logo-master.pdf`, Illustrator 24, vector). Official colours in it: green `#3b8476`, crescent and lettering yellow `#fff685`, white keyline, near-black outline `#231f20`.
+- **Emblem** (the primary mark: green arched panel, crescent, calligraphy and ZAM ZAM PUBLISHERS). Use `zamzam-emblem.svg` everywhere it can be vector (web, print, Canva and Figma) and `zamzam-emblem-1024.png` where a PNG is needed.
+- **Social avatar:** `zamzam-avatar-1080.png` (emblem centred on parchment) for every profile picture, so all channels match.
+- **Horizontal lockup** (emblem, slab wordmark and "Book Sellers & Exporters") for the website header, invoices and export catalogues. Only a web raster exists so far *[confirm: request the lockup as vector too]*.
+- Clear space: ¼ of the emblem's width on all sides. Minimum size: emblem 32px tall on screen, 12 mm in print.
+- Its white keyline and dark outline let the emblem sit on parchment, white, sand **and** deep green. **Don't** recolour, stretch, rotate, add shadows or glows, or place it over busy photos.
 
 ## 5. Components (store and social)
 | Component | Use |
