@@ -54,3 +54,44 @@ Fiqh… made simple. Al Fiqh-ul Muyassar. The beloved classic by Shafeeq ur-Rahm
 **Source:** `facebook-post/fiqh-facebook-post.html`
 
 Use the **Facebook** caption above. It matches the post, including "Fiqh, made simple.", the three features, the specs and the order number.
+
+## Post descriptions for the image post (`facebook-post/`)
+
+### Facebook
+
+📖 Fiqh, made simple. Now in English!
+
+Al Fiqh-ul Muyassar, the trusted classic by Shafeeq ur-Rahman An-Nadwi, is now available in clear, easy English, with the original Arabic text alongside.
+
+📘 English and Arabic together, so you learn the ruling and see its source text
+🕌 From purification (Taharah) to prayer (Salah): the fiqh of daily worship, step by step
+📝 Exercises at the end of every chapter to test, revise and remember
+🎓 Ideal for madrasahs, teachers, students and anyone seeking knowledge
+
+📚 632 pages | Two colour | Hard binding | 9.8 × 7 in
+
+📞 Order now (Call / WhatsApp): +92 309 8204773
+🌐 zamzampublishers.com.pk
+📍 Zam Zam Publishers, Urdu Bazaar, Karachi
+
+#AlFiqhulMuyassar #ZamZamPublishers #IslamicBooks #Fiqh
+
+### Instagram
+
+Fiqh, made simple. 📖 Now in English!
+
+Al Fiqh-ul Muyassar by Shafeeq ur-Rahman An-Nadwi, in clear English with the original Arabic text.
+
+📘 English + Arabic side by side
+🕌 Purification to prayer, step by step
+📝 Exercises after every chapter
+🎓 For madrasahs, students & every seeker
+
+📚 632 pages · Two colour · Hard binding
+
+📞 Order: +92 309 8204773 (Call / WhatsApp)
+🔗 Link in bio · zamzampublishers.com.pk
+
+.
+.
+#AlFiqhulMuyassar #ZamZamPublishers #IslamicBooks #Fiqh #IslamicJurisprudence #LearnFiqh #IslamicKnowledge #Madrasah #IslamicStudies #Taharah #Salah #ArabicEnglish #MuslimStudents #SeekingKnowledge #IslamicBookstore #UrduBazaar #KarachiBooks #PakistanBooks #NewBook #Bookstagram
