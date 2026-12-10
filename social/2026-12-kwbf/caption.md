@@ -32,3 +32,16 @@ Can't make it? Shop online: zamzampublishers.com.pk
 - The bottom-left corner holds only decoration (a book stack), because the profile photo can cover it on desktop.
 - Have the client proofread the Urdu line: زم زم پبلشرز آپ کا منتظر ہے
 - Swap the cover back to the regular brand cover after 21 December.
+
+---
+
+# KWBF 2026: WhatsApp status (1080 × 1920)
+
+**Image:** `whatsapp-status/kwbf-2026-whatsapp-status.jpg` (a `.png` copy is next to it).
+**Source:** `whatsapp-status/build.py` builds `kwbf-whatsapp-status.html`.
+
+The top 200 px and bottom 160 px are decoration only, so WhatsApp's progress bar, name and reply box don't cover any text.
+
+**Text to send with the status:**
+کراچی عالمی کتب میلہ 2026 — ہال 1، اسٹال 58 📚
+Meet us at Stall 58, Hall 1 · Karachi Expo Centre · 17–21 Dec
