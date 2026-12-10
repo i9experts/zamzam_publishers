@@ -45,3 +45,12 @@ Al Fiqh-ul Muyassar, the beloved classic by Shafeeq ur-Rahman An-Nadwi, now in c
 ## Voiceover script
 
 Fiqh… made simple. Al Fiqh-ul Muyassar. The beloved classic by Shafeeq ur-Rahman An-Nadwi, now in clear English, with the original Arabic text. From purification to prayer, the rulings of daily worship, one lesson at a time. Every chapter ends with exercises that turn knowledge into understanding. Ideal for madrasahs, students, and every seeker. From Zam Zam Publishers. Order your copy today.
+
+---
+
+# Facebook feed post (1080 × 1350)
+
+**Image:** `facebook-post/al-fiqh-ul-muyassar-facebook-post.jpg` (exported at 2160 × 2700; a `.png` copy is next to it).
+**Source:** `facebook-post/fiqh-facebook-post.html`
+
+Use the **Facebook** caption above. It matches the post, including "Fiqh, made simple.", the three features, the specs and the order number.

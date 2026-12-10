@@ -1,0 +1,77 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700;800&family=Inter:wght@500;600;700;800&family=Aref+Ruqaa:wght@700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0}
+.post{width:1080px;height:1350px;position:relative;overflow:hidden;background:radial-gradient(80% 50% at 70% 45%,#fffdf6,#faf7ef 55%,#eee7d3);font-family:Inter,sans-serif;color:#1b2420}
+.arcade{position:absolute;inset:0 0 auto 0;height:560px}
+.eyebrow{position:absolute;left:64px;top:64px;display:inline-flex;align-items:center;gap:12px;background:#1f4a42;color:#fff685;font-weight:800;font-size:21px;letter-spacing:3px;padding:12px 22px;border-radius:999px}
+.eyebrow i{width:10px;height:10px;border-radius:50%;background:#f4c430;display:block}
+h1{position:absolute;left:64px;top:122px;margin:0;font-family:'Roboto Slab',serif;font-weight:800;font-size:112px;line-height:.98;letter-spacing:-3px;color:#1f4a42}
+h1 em{font-style:normal;color:#2e6b60;background:linear-gradient(transparent 70%,#f4c430 70% 90%,transparent 90%)}
+.ar{position:absolute;right:58px;top:70px;text-align:center;direction:rtl}
+.ar .t{font-family:'Aref Ruqaa',serif;font-size:92px;line-height:1.25;color:#2e6b60}
+.ar .s{font-family:'Amiri',serif;font-size:34px;color:#b48a1c;margin-top:-6px}
+.sub{position:absolute;left:66px;top:350px;font-size:25px;font-weight:600;color:#55615c}
+.sub b{color:#1f4a42}
+/* hero */
+.archbg{position:absolute;left:408px;top:420px;width:612px;height:560px}
+.page{position:absolute;width:330px;background:#fff;box-shadow:0 22px 40px rgba(31,74,66,.22);border-radius:3px}
+.page img{width:100%;display:block;border-radius:3px}
+.pg1{left:56px;top:476px;transform:rotate(-7deg)}
+.pg2{left:224px;top:528px;transform:rotate(3deg)}
+.chip{position:absolute;padding:10px 20px;border-radius:999px;font-weight:800;font-size:22px;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.ch1{left:40px;top:458px;background:#3b8476;color:#fff;transform:rotate(-7deg)}
+.ch2{left:400px;top:922px;background:#f4c430;color:#1f4a42;font-family:'Amiri',serif;font-size:26px;padding:6px 22px}
+.book3d{position:absolute;left:600px;top:448px;width:340px;height:480px;perspective:1600px}
+.bk{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(3deg)}
+.front{position:absolute;inset:0;background:url(img/front.jpg) center/cover;border-radius:2px 8px 8px 2px;box-shadow:inset 10px 0 12px -6px rgba(0,0,0,.35)}
+.spine{position:absolute;left:0;top:0;width:52px;height:480px;background:url(img/spine.jpg) center/cover;transform-origin:0 50%;transform:rotateY(90deg) translateX(-52px);filter:brightness(.78)}
+.pages3d{position:absolute;right:-1px;top:6px;width:46px;height:468px;transform-origin:100% 50%;transform:rotateY(-90deg) translateX(46px);background:repeating-linear-gradient(90deg,#f2ede0 0 2px,#ddd5c0 2px 3px)}
+.gloss{position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.28) 48%,transparent 60%);border-radius:2px 8px 8px 2px}
+.floor{position:absolute;left:560px;top:930px;width:440px;height:50px;border-radius:50%;background:radial-gradient(closest-side,rgba(20,48,43,.45),transparent)}
+.badge{position:absolute;left:878px;top:404px;width:128px;height:128px;border-radius:50%;background:#f4c430;color:#1f4a42;text-align:center;display:flex;flex-direction:column;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.25);transform:rotate(10deg)}
+.badge b{font-family:'Roboto Slab',serif;font-size:44px;line-height:1}.badge span{font-weight:800;font-size:16px;letter-spacing:2px}
+/* features */
+.feats{position:absolute;left:64px;right:64px;top:1012px;display:flex;gap:18px}
+.f{flex:1;background:#fff;border-radius:18px;padding:18px 18px 18px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 12px 30px rgba(31,74,66,.10)}
+.f svg{flex:none;width:58px;height:58px}
+.f div{font-weight:700;font-size:21px;line-height:1.22;color:#1f4a42}
+/* band */
+.band{position:absolute;left:0;right:0;bottom:0;height:194px;background:#1f4a42;color:#faf7ef}
+.band:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:#f4c430}
+.specs{position:absolute;left:64px;top:36px;font-weight:700;font-size:22px;letter-spacing:.5px;color:#c9ddd6}
+.order{position:absolute;left:64px;top:76px;font-family:'Roboto Slab',serif;font-weight:800;font-size:42px;color:#fff685}
+.web{position:absolute;left:64px;top:136px;font-weight:600;font-size:21px}
+.logo{position:absolute;right:56px;top:52px;height:96px}
+</style></head><body><div class="post">
+<svg class="arcade" viewBox="0 0 1080 560" preserveAspectRatio="none"><defs><pattern id="ar" width="90" height="130" patternUnits="userSpaceOnUse"><path d="M15 120V58C15 30 33 18 45 8C57 18 75 30 75 58V120" fill="none" stroke="#e6dcc2" stroke-width="2.5"/></pattern>
+<linearGradient id="fd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="mk"><rect width="1080" height="560" fill="url(#fd)"/></mask></defs>
+<rect width="1080" height="560" fill="url(#ar)" mask="url(#mk)"/></svg>
+<div class="eyebrow"><i></i>NEW · ENGLISH EDITION</div>
+<h1>Fiqh,<br><em>made simple.</em></h1>
+<div class="ar"><div class="t">الفقه الميسر</div><div class="s">مع التمارين</div></div>
+<div class="sub"><b>Al Fiqh-ul Muyassar</b> · English translation with Arabic text<br>by Shafeeq ur-Rahman An-Nadwi</div>
+<svg class="archbg" viewBox="0 0 612 560"><defs><radialGradient id="g" cx="50%" cy="55%" r="60%"><stop offset="0" stop-color="#3b8476"/><stop offset="1" stop-color="#1f4a42"/></radialGradient></defs>
+<path d="M10 560V250C10 130 170 50 306 6C442 50 602 130 602 250V560Z" fill="url(#g)"/>
+<path d="M34 560V256C34 148 182 76 306 34C430 76 578 148 578 256V560" fill="none" stroke="#f4c430" stroke-width="3"/>
+<path d="M56 560V262C56 162 192 96 306 60C420 96 556 162 556 262V560" fill="none" stroke="#fff685" stroke-width="1.2" opacity=".5"/>
+<g fill="#fff685" opacity=".6"><circle cx="120" cy="190" r="2.5"/><circle cx="500" cy="160" r="2"/><circle cx="540" cy="330" r="2.5"/><circle cx="90" cy="380" r="2"/><circle cx="306" cy="110" r="3"/></g></svg>
+<div class="page pg1"><img src="img/p03.jpg"></div>
+<div class="page pg2"><img src="img/p10.jpg"></div>
+<div class="chip ch1">Clear English</div>
+<div class="chip ch2">النص العربي</div>
+<div class="floor"></div>
+<div class="book3d"><div class="bk"><div class="spine"></div><div class="pages3d"></div><div class="front"></div><div class="gloss"></div></div></div>
+<div class="badge"><b>632</b><span>PAGES</span></div>
+<div class="feats">
+ <div class="f"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#e4f0ec"/><path d="M29 13C24 21 19 27 19 33a10 10 0 0 0 20 0c0-6-5-12-10-20z" fill="#3b8476"/><path d="M24 34a5 5 0 0 0 5 5" stroke="#fff685" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><div>From purification to prayer</div></div>
+ <div class="f"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#e4f0ec"/><rect x="17" y="13" width="24" height="32" rx="3" fill="#3b8476"/><path d="M22 22h14M22 28h14M22 34h8" stroke="#faf7ef" stroke-width="2.5" stroke-linecap="round"/><circle cx="40" cy="40" r="9" fill="#f4c430"/><path d="M36 40l3 3 5-6" stroke="#1f4a42" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div>Exercises after every chapter</div></div>
+ <div class="f"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#e4f0ec"/><path d="M10 25l19-9 19 9-19 9z" fill="#3b8476"/><path d="M18 29v8c0 3 5 6 11 6s11-3 11-6v-8l-11 5z" fill="#2e6b60"/><path d="M46 26v10" stroke="#f4c430" stroke-width="3" stroke-linecap="round"/></svg><div>Ideal for madrasahs &amp; students</div></div>
+</div>
+<div class="band">
+ <div class="specs">632 PAGES · TWO COLOUR · HARD BINDING · 9.8 × 7 IN</div>
+ <div class="order">Order now: +92 309 8204773</div>
+ <div class="web">Call / WhatsApp · zamzampublishers.com.pk</div>
+ <img class="logo" src="img/logo-light.svg" alt="Zam Zam Publishers">
+</div>
+</div></body></html>
