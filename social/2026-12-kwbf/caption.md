@@ -20,3 +20,15 @@ Can't make it? Shop online: zamzampublishers.com.pk
 - Fair opening hours, if they want them in the caption.
 - Any fair-only discount. None is mentioned until they confirm one.
 - The Urdu lines. Please have the client proofread them.
+
+---
+
+# KWBF 2026: Facebook page cover (1640 × 624)
+
+**Image:** `facebook-cover/kwbf-2026-facebook-cover.png` (exported at 3280 × 1248), with a lighter `.jpg` copy.
+**Source:** `facebook-cover/build.py` builds `kwbf-facebook-cover.html`.
+
+- All key text sits in the middle 1110 px, so nothing is cut off when the phone app crops the sides.
+- The bottom-left corner holds only decoration (a book stack), because the profile photo can cover it on desktop.
+- Have the client proofread the Urdu line: زم زم پبلشرز آپ کا منتظر ہے
+- Swap the cover back to the regular brand cover after 21 December.
