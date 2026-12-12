@@ -21,3 +21,21 @@ Store graphics for https://zam-zam-publishers.solvexo.store/, styled after Sidr 
 - Text sits on the left 50% of sliders and banners. If the theme crops on mobile, keep the crop anchored left.
 - The book covers in `img/` come from the current store's product images (cropped). Swap in better scans where available.
 - To edit: change `build.py`, then run `python3 build.py && node render.js [filter]`. The renders land in `out/` as PNG; convert non-icon files to JPG as before.
+
+## 5. Scrolling book-wall video (Sidr-style)
+`out/video/`: seamless 18-second loops, no audio, made for autoplay + muted + loop.
+
+| File | Size | Use |
+|---|---|---|
+| `hero-scrolling-books-1920x840.mp4` / `.webm` | 1920 × 840 (same ratio as 1600 × 700) | A complete video hero slide: headline, buttons and stats on the left, scrolling book columns on the right |
+| `collage-scrolling-books-1080x1200.mp4` / `.webm` | 1080 × 1200 | The book wall alone, to sit beside the theme's own live HTML headline (like Sidr's hero) |
+| `*-poster.jpg` | | First frame, used as the poster or fallback image |
+
+Embed snippet, if the theme accepts custom HTML:
+```html
+<video autoplay muted loop playsinline poster="collage-scrolling-books-1080x1200-poster.jpg" style="width:100%;border-radius:24px">
+  <source src="collage-scrolling-books-1080x1200.webm" type="video/webm">
+  <source src="collage-scrolling-books-1080x1200.mp4" type="video/mp4">
+</video>
+```
+To rebuild: `python3 video.py`, then `node render-video.js video-hero 1600 700 1.2 <frames>` (or `video-collage 720 800 1.5`), then encode the frames with ffmpeg.
