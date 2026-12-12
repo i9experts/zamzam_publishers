@@ -127,3 +127,17 @@ B.page('video-hero', 1600, 700, bg + text + wall(850, 0, 696, 700) + JS, CSS)
 bg2 = '<div class="abs" style="inset:0;background:#faf7ef"></div>'
 B.page('video-collage', 720, 800, bg2 + wall(12, 0, 696, 800) + JS, CSS)
 print('heights', H1, H2, H3)
+
+# ---- 1920x1080 full-HD hero (designed at 1600x900, rendered at 1.2x)
+CSS_FHD = CSS + """
+.hero-t{left:110px;width:720px}
+.hero-t h1{font-size:76px}
+.hero-t .sub{font-size:22px;max-width:660px}
+.ctas .btn{font-size:20px;padding:19px 32px}
+.stats{margin-top:46px;gap:40px}
+.wall-z{position:absolute;left:770px;top:0;width:800px;height:900px;transform-origin:0 0}
+"""
+bg3 = bg.replace('width:620px;height:620px', 'width:760px;height:760px').replace('width:600px;height:600px', 'width:760px;height:760px')
+# wall scaled 1.12x so the tiles fill the taller frame
+B.page('video-hero-1080', 1600, 900,
+       bg3 + text + '<div class="wall-z" style="transform:scale(1.1)">' + wall(20, 0, 696, 818) + '</div>' + JS, CSS_FHD)

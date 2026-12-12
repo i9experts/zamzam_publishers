@@ -27,6 +27,7 @@ Store graphics for https://zam-zam-publishers.solvexo.store/, styled after Sidr 
 
 | File | Size | Use |
 |---|---|---|
+| `hero-scrolling-books-1920x1080.mp4` / `.webm` | **1920 × 1080 (Full HD, 16:9)** | The main version: full hero with headline, buttons, stats and the scrolling book wall |
 | `hero-scrolling-books-1920x840.mp4` / `.webm` | 1920 × 840 (same ratio as 1600 × 700) | A complete video hero slide: headline, buttons and stats on the left, scrolling book columns on the right |
 | `collage-scrolling-books-1080x1200.mp4` / `.webm` | 1080 × 1200 | The book wall alone, to sit beside the theme's own live HTML headline (like Sidr's hero) |
 | `*-poster.jpg` | | First frame, used as the poster or fallback image |
@@ -38,4 +39,4 @@ Embed snippet, if the theme accepts custom HTML:
   <source src="collage-scrolling-books-1080x1200.mp4" type="video/mp4">
 </video>
 ```
-To rebuild: `python3 video.py`, then `node render-video.js video-hero 1600 700 1.2 <frames>` (or `video-collage 720 800 1.5`), then encode the frames with ffmpeg.
+To rebuild: `python3 video.py`, then `node render-video.js video-hero 1600 700 1.2 <frames>` (or `video-hero-1080 1600 900 1.2`, `video-collage 720 800 1.5`), then encode the frames with ffmpeg.
