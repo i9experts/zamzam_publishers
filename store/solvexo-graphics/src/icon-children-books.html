@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700;800;900&family=Inter:wght@500;600;700;800&family=Amiri:wght@700&family=Baloo+2:wght@700;800&family=Noto+Nastaliq+Urdu:wght@700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent}
+.c{position:relative;overflow:hidden;font-family:Inter,sans-serif;color:#1b2420}
+.abs{position:absolute}
+.eb{display:flex;align-items:center;gap:14px;font-weight:800;font-size:17px;letter-spacing:3.5px;text-transform:uppercase;color:#2e6b60}
+.eb:before{content:"";width:38px;height:4px;border-radius:2px;background:#f4c430}
+h1{font-family:'Roboto Slab',serif;font-weight:800;letter-spacing:-2px;color:#1f4a42;margin:0}
+h1 span{display:block;color:#3b8476}
+.sub{font-weight:500;color:#55615c;margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;font-weight:700;border-radius:999px;background:#1f4a42;color:#fff;white-space:nowrap}
+.btn svg{width:20px;height:20px}
+.btn.ghost{background:transparent;color:#1f4a42;box-shadow:inset 0 0 0 2px #1f4a42}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:12px 20px 12px 14px;font-weight:700;font-size:17px;color:#1f4a42;box-shadow:0 14px 34px rgba(31,74,66,.16);white-space:nowrap;z-index:30}
+.chip i{width:28px;height:28px;border-radius:50%;background:#e4f0ec;display:grid;place-items:center}
+.chip i:after{content:"";width:10px;height:10px;border-radius:50%;background:#f4c430}
+/* 3D book */
+.b3{position:absolute;perspective:1900px;perspective-origin:50% 45%}
+.b3 .bk{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(var(--ry)) rotateZ(var(--rz))}
+.b3 .bk>div{position:absolute}
+.b3 .bc{inset:0;background:var(--bc);border-radius:3px 8px 8px 3px;transform:translateZ(calc(-1 * var(--t)))}
+.b3 .pg{left:100%;top:1.4%;width:var(--t);height:97.2%;transform-origin:0 50%;transform:translateZ(-1px) rotateY(90deg);
+ background:linear-gradient(90deg,rgba(0,0,0,.20),rgba(0,0,0,0) 30%,rgba(0,0,0,.10)),repeating-linear-gradient(180deg,#f8f4ea 0 1.5px,#e2dac7 1.5px 2.4px)}
+.b3 .sp{left:0;top:0;width:var(--t);height:100%;transform-origin:0 50%;transform:rotateY(90deg);background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.12) 45%,rgba(0,0,0,.3)),var(--bc)}
+.b3 .fr{inset:0;background-size:cover;background-position:center;border-radius:2px 7px 7px 2px;overflow:hidden}
+.b3 .fr:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.40) 0,rgba(0,0,0,.10) 2.2%,rgba(255,255,255,.22) 3.4%,rgba(0,0,0,.16) 5.2%,rgba(0,0,0,0) 8%)}
+.b3 .fr:after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(255,255,255,0) 32%,rgba(255,255,255,.20) 46%,rgba(255,255,255,0) 58%),linear-gradient(90deg,rgba(0,0,0,0) 72%,rgba(0,0,0,.12))}
+.b3 .fl{position:absolute;left:-14%;right:-26%;bottom:-6%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(15,40,34,.55),rgba(15,40,34,.18) 60%,transparent);filter:blur(3px);transform:none}
+.c{background:transparent}.c{width:800px;height:800px;background:transparent}</style></head><body><div class="c"><svg width="800" height="800" viewBox="0 0 200 200"><path d="M22,194 V110.7 C22,51.4 68.8,23.4 100.0,14 C131.2,23.4 178,51.4 178,110.7 V194 Z" fill="#fbe1d3"/><path d="M29,187 V109.0 C29,55.1 71.6,29.5 100.0,21 C128.4,29.5 171,55.1 171,109.0 V187 Z" fill="none" stroke="#f4c430" stroke-width="1.6" opacity=".9"/><ellipse cx="100" cy="184" rx="62" ry="5" fill="#1f4a42" opacity=".10"/>
+  <rect x="38" y="104" width="54" height="54" rx="8" fill="#f4c430" stroke="#1f4a42" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="65" y="146" font-family="Amiri" font-weight="700" font-size="40" text-anchor="middle" fill="#1f4a42">ب</text>
+  <rect x="106" y="104" width="54" height="54" rx="8" fill="#8cc5b2" stroke="#1f4a42" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="133" y="148" font-family="Amiri" font-weight="700" font-size="42" text-anchor="middle" fill="#1f4a42">أ</text>
+  <rect x="72" y="50" width="54" height="54" rx="8" fill="#f19b7c" stroke="#1f4a42" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="99" y="92" font-family="Amiri" font-weight="700" font-size="40" text-anchor="middle" fill="#1f4a42">ت</text>
+  <path d="M150 52 a18 18 0 1 0 16 28 a14 14 0 1 1-16-28z" fill="#f4c430" stroke="#1f4a42" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="44" cy="70" r="5" fill="#3b8476"/></svg></div></body></html>
