@@ -40,5 +40,33 @@
   "w": 800,
   "h": 800,
   "dsf": 1.35
+ },
+ {
+  "html": "src/page-faq.html",
+  "out": "page-banners/faq-1920x600",
+  "w": 1600,
+  "h": 500,
+  "dsf": 1.2
+ },
+ {
+  "html": "src/page-faq-m.html",
+  "out": "page-banners/faq-mobile-1080x1080",
+  "w": 800,
+  "h": 800,
+  "dsf": 1.35
+ },
+ {
+  "html": "src/page-shipping-policy.html",
+  "out": "page-banners/shipping-policy-1920x600",
+  "w": 1600,
+  "h": 500,
+  "dsf": 1.2
+ },
+ {
+  "html": "src/page-shipping-policy-m.html",
+  "out": "page-banners/shipping-policy-mobile-1080x1080",
+  "w": 800,
+  "h": 800,
+  "dsf": 1.35
  }
 ]

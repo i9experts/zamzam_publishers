@@ -90,6 +90,49 @@ def art_contact():
     return a
 
 
+def art_faq():
+    a = arch_svg('#e8e3f3', G)
+    rows = [('How do I place an order?', True), ('Do you deliver outside Karachi?', False), ('Can madrasahs order in bulk?', False)]
+    y = 150
+    for q, open_ in rows:
+        h = 96 if open_ else 58
+        a += (f'<div class="abs" style="left:150px;top:{y}px;width:360px;height:{h}px;background:#fff;border-radius:16px;z-index:4;'
+              f'box-shadow:0 12px 28px rgba(31,74,66,.12);padding:16px 18px">'
+              f'<div style="display:flex;justify-content:space-between;align-items:center;font:700 15px Inter;color:{G9}">{q}'
+              f'<span style="width:26px;height:26px;border-radius:50%;background:{G1 if not open_ else G};color:{G9 if not open_ else "#fff"};'
+              f'display:grid;place-items:center;font:800 17px Inter;flex:none">{"–" if open_ else "+"}</span></div>'
+              + ('<div style="margin-top:12px"><div style="height:7px;width:88%;border-radius:4px;background:#e6ece9"></div>'
+                 '<div style="height:7px;width:62%;border-radius:4px;background:#e6ece9;margin-top:8px"></div></div>' if open_ else '')
+              + '</div>')
+        y += h + 14
+    a += (f'<svg class="abs" style="left:440px;top:36px;z-index:5" width="130" height="120" viewBox="0 0 130 120">'
+          f'<path d="M14 10h102a10 10 0 0 1 10 10v56a10 10 0 0 1-10 10H50l-24 22v-22H14A10 10 0 0 1 4 76V20a10 10 0 0 1 10-10z" fill="{GOLD}" stroke="{G9}" stroke-width="4" stroke-linejoin="round"/>'
+          f'<text x="65" y="66" text-anchor="middle" font-family="Roboto Slab" font-weight="900" font-size="46" fill="{G9}">?</text></svg>')
+    a += (f'<svg class="abs" style="left:70px;top:70px;z-index:5" width="100" height="92" viewBox="0 0 100 92">'
+          f'<path d="M86 8H14A10 10 0 0 0 4 18v40a10 10 0 0 0 10 10h8v18l20-18h44a10 10 0 0 0 10-10V18A10 10 0 0 0 86 8z" fill="#fff" stroke="{G9}" stroke-width="4" stroke-linejoin="round"/>'
+          f'<circle cx="30" cy="38" r="5" fill="{G}"/><circle cx="50" cy="38" r="5" fill="{G}"/><circle cx="70" cy="38" r="5" fill="{G}"/></svg>')
+    return a
+
+
+def art_shipping():
+    a = arch_svg('#dcefe8', G)
+    a += (f'<svg class="abs" style="left:120px;top:110px;z-index:3" width="420" height="340" viewBox="0 0 300 243">'
+          f'<path d="M6 214 C60 170 110 236 170 200 S260 150 286 60" fill="none" stroke="{G}" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>'
+          f'<g transform="translate(70 66)">'
+          f'<path d="M0 40 L70 10 L140 40 L70 70Z" fill="#e8c48e" stroke="{G9}" stroke-width="3.5" stroke-linejoin="round"/>'
+          f'<path d="M0 40 V110 L70 140 V70Z" fill="#d6a86a" stroke="{G9}" stroke-width="3.5" stroke-linejoin="round"/>'
+          f'<path d="M140 40 V110 L70 140 V70Z" fill="#c4935a" stroke="{G9}" stroke-width="3.5" stroke-linejoin="round"/>'
+          f'<path d="M35 25 L105 55 V82" fill="none" stroke="{G9}" stroke-width="3"/>'
+          f'<path d="M105 55 L105 82 L118 76 L118 49Z" fill="{PARCH}" stroke="{G9}" stroke-width="2.5" stroke-linejoin="round"/>'
+          f'<path d="M30 96 L52 106 M30 104 L46 111" stroke="{G9}" stroke-width="3" stroke-linecap="round"/></g></svg>')
+    a += (f'<svg class="abs" style="left:500px;top:70px;z-index:4" width="70" height="90" viewBox="0 0 70 90">'
+          f'<path d="M35 4a30 30 0 0 1 30 30c0 24-30 52-30 52S5 58 5 34A30 30 0 0 1 35 4z" fill="{GOLD}" stroke="{G9}" stroke-width="4"/>'
+          f'<circle cx="35" cy="34" r="11" fill="{G9}"/></svg>')
+    a += f'<div class="pill" style="left:0;top:60px">{svg_i("#fff1c2", TRUCK)}<div><b>Free delivery</b><span>on orders over Rs 3,000</span></div></div>'
+    a += f'<div class="pill" style="left:380px;top:360px">{svg_i("#fbe3d6", PIN)}<div><b>Across Pakistan</b><span>from Urdu Bazaar, Karachi</span></div></div>'
+    return a
+
+
 PAGES = [
     ('about-us', 'About us', 'Serving the Ummah<span>through books since 1992</span>',
      'Zam Zam Publishers is a publisher, bookseller and exporter in Urdu Bazaar, Karachi, printing Quran, Dars-e-Nizami, '
@@ -103,7 +146,15 @@ PAGES = [
      'Questions about an order, bulk orders for madrasahs, or a title you can\'t find? Call or WhatsApp us, '
      'or visit our store in Urdu Bazaar, Karachi.', 'Contact Us', art_contact,
      f'radial-gradient(80% 120% at 75% 35%,#f4fbf8,{G1} 60%,#cfe5dd)', G),
+    ('faq', 'FAQ', 'Frequently asked<span>questions</span>',
+     'Orders, payment, delivery and returns, answered. Can\'t find what you need? Call or WhatsApp us on +92 309 8204773.',
+     'FAQ', art_faq, f'radial-gradient(80% 120% at 75% 35%,#faf8ff,#efeaf8 60%,#e2dcf0)', G),
+    ('shipping-policy', 'Shipping policy', 'Delivered with care,<span>across Pakistan</span>',
+     'How we pack and ship your order, delivery charges and what to expect after you order. '
+     'Delivery is free on orders over Rs 3,000.', 'Shipping Policy', art_shipping,
+     f'radial-gradient(80% 120% at 75% 35%,#f4fbf8,{G1} 60%,#cfe5dd)', G),
 ]
+
 
 JOBS = []
 for slug, eb, h1, sub, crumb, art, bg, line in PAGES:
