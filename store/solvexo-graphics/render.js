@@ -2,11 +2,11 @@
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 (async () => {
-  const jobs = JSON.parse(fs.readFileSync(path.join(__dirname, 'jobs.json')));
+  const jobs = JSON.parse(fs.readFileSync(path.join(__dirname, process.env.JOBS || 'jobs.json')));
   const filt = process.argv[2] || '';
   const b = await chromium.launch();
   for (const j of jobs.filter(j => j.out.includes(filt))) {
-    const p = await b.newPage({ viewport: { width: j.w, height: j.h }, deviceScaleFactor: 2 });
+    const p = await b.newPage({ viewport: { width: j.w, height: j.h }, deviceScaleFactor: j.dsf || 2 });
     p.on('pageerror', e => console.log('PAGEERR', j.out, e.message));
     await p.goto('file://' + path.join(__dirname, j.html));
     await p.waitForLoadState('networkidle');

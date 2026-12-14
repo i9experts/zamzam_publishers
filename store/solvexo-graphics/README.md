@@ -40,3 +40,10 @@ Embed snippet, if the theme accepts custom HTML:
 </video>
 ```
 To rebuild: `python3 video.py`, then `node render-video.js video-hero 1600 700 1.2 <frames>` (or `video-hero-1080 1600 900 1.2`, `video-collage 720 800 1.5`), then encode the frames with ffmpeg.
+
+## 6. Page-header banners
+`out/page-banners/`: About Us, Sale New and Contact Us. Each comes in two sizes:
+- **Desktop:** 1920 × 600. Text is on the left (with a Home › Page breadcrumb) and the artwork is on the right.
+- **Mobile:** 1080 × 1080. Text is on top and the artwork below.
+
+Contact details are from the store header: +92 309 8204773, Urdu Bazaar, Karachi. The Sale banner makes no claim about a discount percentage. To rebuild: `python3 pages.py && JOBS=pages-jobs.json node render.js`.

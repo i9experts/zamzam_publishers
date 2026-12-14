@@ -1,0 +1,44 @@
+[
+ {
+  "html": "src/page-about-us.html",
+  "out": "page-banners/about-us-1920x600",
+  "w": 1600,
+  "h": 500,
+  "dsf": 1.2
+ },
+ {
+  "html": "src/page-about-us-m.html",
+  "out": "page-banners/about-us-mobile-1080x1080",
+  "w": 800,
+  "h": 800,
+  "dsf": 1.35
+ },
+ {
+  "html": "src/page-sale.html",
+  "out": "page-banners/sale-1920x600",
+  "w": 1600,
+  "h": 500,
+  "dsf": 1.2
+ },
+ {
+  "html": "src/page-sale-m.html",
+  "out": "page-banners/sale-mobile-1080x1080",
+  "w": 800,
+  "h": 800,
+  "dsf": 1.35
+ },
+ {
+  "html": "src/page-contact-us.html",
+  "out": "page-banners/contact-us-1920x600",
+  "w": 1600,
+  "h": 500,
+  "dsf": 1.2
+ },
+ {
+  "html": "src/page-contact-us-m.html",
+  "out": "page-banners/contact-us-mobile-1080x1080",
+  "w": 800,
+  "h": 800,
+  "dsf": 1.35
+ }
+]
