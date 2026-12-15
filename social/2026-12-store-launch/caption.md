@@ -60,3 +60,27 @@ Our new and upgraded online store is here, built on @solvexo*.
 - Update the **link in bio** on Instagram to https://www.zamzampublishers.com.pk/ before this goes up.
 - Optional: share the 1920×1080 scrolling hero video (`store/solvexo-graphics/out/video/`) as a story or reel the same day, with the caption "Take a look around 👀" and a link sticker.
 - Pin the Facebook post to the top of the page for the first week.
+
+---
+
+# Reel (20 s, 9:16, 720p): `store-launch-reel-720p.mp4`
+**Voiceover:** Danish Tufail (ElevenLabs), sped up to 1.08× to fit 20 seconds. **Music:** "My Heart Calls Ya Allah", kept low under the voice.
+**Scenes:**
+1. الحمد لله
+2. NOW LIVE, "Our new online store is live!" with a laptop showing the real site
+3. A phone scrolling the real store, with chips: Find any book in seconds, Save your favourites, Order from your phone (tap on Add to cart)
+4. Free delivery across Pakistan on orders over Rs 3,000
+5. The URL typed out, Shop now, phone number, Urdu line, "Powered by Solvexo"
+6. Zam Zam logo outro
+
+**Voiceover script:** "Alhamdulillah! Zam Zam Publishers' new online store is now live. Find any book in seconds, save your favourites, and order easily from your phone. Free delivery across Pakistan on orders over three thousand rupees. Visit zamzampublishers dot com dot p k, today."
+
+## Reel caption (Instagram / Facebook Reels)
+Alhamdulillah, it's live! 🎉 Our new online store is here. Find any book in seconds, save your favourites and order right from your phone.
+🚚 Free delivery across Pakistan on orders over Rs 3,000
+
+الحمدللہ! ہماری نئی ویب سائٹ لائیو ہے۔ اب موبائل سے آرام سے آرڈر کریں۔
+
+🔗 zamzampublishers.com.pk · 📞 +92 309 8204773
+
+#ZamZamPublishers #IslamicBooks #NewWebsite #OnlineBookstore #Karachi #UrduBazaar #Solvexo #Reels
