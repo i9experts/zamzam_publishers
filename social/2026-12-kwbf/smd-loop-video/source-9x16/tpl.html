@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Nastaliq+Urdu:wght@600;700&family=Roboto+Slab:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#3b8476;--g7:#2e6b60;--g9:#1f4a42;--g1:#e4f0ec;--cy:#fff685;--gold:#f4c430;--parch:#faf7ef;--sand:#eee7d3;--ink:#1b2420;--muted:#55615c}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:720px;height:1280px;overflow:hidden;background:#1f4a42}
+#stage{position:relative;width:720px;height:1280px;overflow:hidden;font-family:Inter,sans-serif}
+.scene{position:absolute;inset:0;display:none;overflow:hidden}
+.abs{position:absolute}
+/* green base with cover mosaic */
+.gbase{position:absolute;inset:0;background:#1f4a42;overflow:hidden}
+.mos{position:absolute;left:-320px;top:-260px;width:1400px;height:1800px;transform:rotate(-8deg)}
+.mrow{position:absolute;left:0;height:150px;white-space:nowrap}
+.mrow img{position:absolute;top:0;width:96px;height:136px;object-fit:cover;border-radius:3px}
+.gover{position:absolute;inset:0;background:radial-gradient(ellipse 70% 75% at 50% 48%,rgba(46,107,96,.86) 0%,rgba(31,74,66,.93) 55%,rgba(18,46,41,.97) 100%)}
+.arcade{position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='120'%3E%3Cpath d='M8 120V58Q8 22 40 8Q72 22 72 58V120' fill='none' stroke='%23fff685' stroke-width='2'/%3E%3C/svg%3E");background-size:80px 120px}
+.frame{position:absolute;inset:18px;border:1.5px solid rgba(244,196,48,.45);border-radius:4px}
+.frame2{position:absolute;inset:26px;border:1px solid rgba(244,196,48,.22);border-radius:3px}
+/* intro / outro */
+.center{position:absolute;left:0;right:0;text-align:center}
+.logo{position:absolute;left:50%;width:580px;margin-left:-290px}
+.rule{position:absolute;left:50%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.kw{font-family:'Roboto Slab',serif;font-weight:800;color:var(--cy);font-size:44px;line-height:1.15;letter-spacing:4px}
+.pill{display:inline-block;background:var(--gold);color:var(--g9);font-family:'Roboto Slab',serif;font-weight:800;font-size:28px;letter-spacing:2px;padding:10px 30px 11px;border-radius:40px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sub{font-family:Inter;font-weight:500;font-size:24px;line-height:1.45;padding:0 70px;color:#f3efe2;letter-spacing:.5px}
+.sub b{color:var(--cy);font-weight:700}
+/* category card */
+.clabel{font-family:Inter;font-weight:700;font-size:15px;letter-spacing:5px;color:var(--gold)}
+.ctitle{font-family:'Roboto Slab',serif;font-weight:800;font-size:60px;text-align:center;line-height:1.05;color:var(--parch)}
+.curdu{font-family:'Noto Nastaliq Urdu',serif;font-weight:700;font-size:34px;line-height:2.1;color:var(--cy);direction:rtl}
+.ccount{display:inline-block;border:1.5px solid rgba(244,196,48,.7);color:var(--parch);font-family:Inter;font-weight:600;font-size:18px;padding:8px 22px;border-radius:30px}
+.ccount b{color:var(--cy)}
+.fan{position:absolute;left:160px;top:610px;width:400px;height:430px}
+.fan .fb{position:absolute;left:50%;bottom:40px;transform-origin:50% 100%}
+.fan .fb img{display:block;height:300px;border-radius:2px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+/* page */
+.pbase{position:absolute;inset:0;background:var(--parch)}
+.parc{position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='120'%3E%3Cpath d='M8 120V58Q8 22 40 8Q72 22 72 58V120' fill='none' stroke='%231f4a42' stroke-width='2'/%3E%3C/svg%3E");background-size:80px 120px}
+.hdr{position:absolute;left:0;right:0;top:0;height:92px}
+.hlogo{position:absolute;left:30px;top:26px;height:52px}
+.hkw{position:absolute;right:30px;top:28px;text-align:right}
+.hkw .a{font-family:'Roboto Slab',serif;font-weight:800;font-size:17px;letter-spacing:1.2px;color:var(--g9)}
+.hkw .b{font-family:Inter;font-weight:600;font-size:14px;color:var(--g);margin-top:5px;letter-spacing:.5px}
+.hkw .b span{display:inline-block;background:var(--g9);color:var(--cy);padding:2px 10px;border-radius:12px;margin-left:6px}
+.hline{position:absolute;left:30px;right:30px;top:100px;height:2px;background:linear-gradient(90deg,var(--gold),rgba(244,196,48,.25))}
+.stitle{position:absolute;left:30px;top:116px;font-family:'Roboto Slab',serif;font-weight:800;font-size:30px;color:var(--g9)}
+.sur{position:absolute;right:30px;top:100px;font-family:'Noto Nastaliq Urdu',serif;font-weight:700;font-size:24px;line-height:2.2;color:var(--g7);direction:rtl}
+.dots{position:absolute;left:30px;top:162px;display:flex;gap:7px}
+.dots i{display:block;width:22px;height:5px;border-radius:3px;background:#d9d1bb}
+.dots i.on{background:var(--g)}
+.slot{position:absolute;width:212px;height:464px}
+.niche{position:absolute;left:0;top:0}
+.bk{position:absolute;left:50%;bottom:92px;perspective:900px}
+.bk .in{position:relative;transform-origin:0% 50%}
+.bk img{display:block;border-radius:1px 3px 3px 1px}
+.bk .sh{position:absolute;inset:0;border-radius:1px 3px 3px 1px;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(0,0,0,.05) 3.5%,rgba(255,255,255,.22) 5.5%,rgba(255,255,255,0) 11%,rgba(0,0,0,0) 85%,rgba(0,0,0,.08) 100%);box-shadow:10px 12px 22px rgba(20,40,35,.38),2px 2px 4px rgba(0,0,0,.2)}
+.ttl{position:absolute;left:0;right:0;top:366px;text-align:center;font-family:'Roboto Slab',serif;font-weight:700;font-size:18px;line-height:1.22;color:var(--ink)}
+.ledge{position:absolute;left:30px;right:30px;height:14px;background:linear-gradient(180deg,#3b8476,#2e6b60 60%,#1f4a42);border-radius:2px;box-shadow:0 8px 14px rgba(31,74,66,.25)}
+.ftr{position:absolute;left:0;right:0;bottom:0;height:104px;background:var(--g9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:0 30px;color:#e9e4d4;font-family:Inter;font-size:19px;font-weight:500;letter-spacing:.3px}
+.ftr b{color:var(--cy);font-weight:700}
+</style></head><body><div id="stage"></div>
+<script>
+/*DATA*/
+const S=document.getElementById('stage');
+const cl=(x)=>Math.max(0,Math.min(1,x));
+const eo=(x)=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const eio=(x)=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const prog=(u,a,d)=>eo((u-a)/d);
+function el(tag,cls,parent,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;if(parent)parent.appendChild(e);return e}
+function archPath(x,y,w,h){const r=w/2;const sp=y+h*0.38;return `M${x} ${y+h}V${sp}Q${x} ${y+h*0.12} ${x+r} ${y}Q${x+w} ${y+h*0.12} ${x+w} ${sp}V${y+h}Z`}
+// mosaic (period: shift of K columns over TOTAL; rows periodic with K)
+const PITCH=112,K=8,ROWS=12;const mosaics=[];
+function makeGreen(parent){
+  const g=el('div','gbase',parent);const m=el('div','mos',g);const rows=[];
+  for(let r=0;r<ROWS;r++){const row=el('div','mrow',m);row.style.top=(r*152)+'px';
+    for(let c=0;c<24;c++){const im=el('img','',row);im.src=MOSAIC[(r*K+((c%K)))%MOSAIC.length];im.style.left=(c*PITCH)+'px';}
+    rows.push(row);}
+  el('div','gover',g);el('div','arcade',g);el('div','frame',g);el('div','frame2',g);mosaics.push(rows);return g}
+function mosaicAt(t){const p=(t/TOTAL)*K*PITCH;for(const rows of mosaics)rows.forEach((row,r)=>{const dir=r%2?1:-1;const off=dir>0?(-K*PITCH+p):(-p);row.style.transform=`translateX(${off}px)`})}
+const R=[];// renderers
+SCENES.forEach((sc,idx)=>{
+  const d=el('div','scene',S);sc.el=d;
+  if(sc.type==='intro'||sc.type==='outro'){
+    makeGreen(d);
+    const logo=el('img','logo',d);logo.src='img/zamzam-logo-horizontal-light-2400.png';
+    const rule=el('div','rule',d);
+    const outro=sc.type==='outro';
+    const l1=el('div','center kw',d,outro?'VISIT OUR STALL':'KARACHI WORLD<br>BOOK FAIR 2026');
+    const l2=el('div','center',d,'<span class="pill">STALL 58 &nbsp;·&nbsp; HALL 1</span>');
+    const l3=el('div','center sub',d,outro?'Shop online anytime<br><b>www.zamzampublishers.com.pk</b>':'Expo Centre Karachi<br><b>17–21 December 2026</b>');
+    const l4=el('div','center sub',d,outro?'Islamic books in Urdu, Arabic &amp; English &nbsp;·&nbsp; Urdu Bazaar, Karachi':'Explore our collection of Qurans, Islamic books &amp; children\'s titles');
+    logo.style.top='300px';rule.style.top='520px';l1.style.top=outro?'556px':'550px';l2.style.top=outro?'640px':'680px';l3.style.top=outro?'750px':'790px';l4.style.top=outro?'880px':'920px';l4.style.fontSize='20px';l4.style.opacity=.85;
+    R[idx]=(u,D)=>{
+      const out=1-eio((u-(D-1.1))/0.75);
+      const a=outro?0.35:0.35;
+      const lo=prog(u,a,1.0);logo.style.opacity=lo*out;logo.style.transform=`scale(${0.94+0.06*lo+0.015*cl(u/D)})`;
+      const rw=520*prog(u,a+0.9,0.7);rule.style.width=rw+'px';rule.style.marginLeft=(-rw/2)+'px';rule.style.opacity=out;
+      [[l1,a+1.15],[l2,a+1.55],[l3,a+1.9],[l4,a+2.2]].forEach(([e,s])=>{const p=prog(u,s,0.6);e.style.opacity=p*out*(e===l4?0.85:1);e.style.transform=`translateY(${(1-p)*18}px)`});
+      const pl=l2.firstChild;const pp=prog(u,a+1.55,0.6);pl.style.transform=`scale(${0.85+0.15*pp})`;
+    };
+  } else if(sc.type==='cat'){
+    makeGreen(d);
+    const box=el('div','abs',d);box.style.left='40px';box.style.top='0';box.style.width='640px';box.style.height='1280px';box.style.textAlign='center';
+    const lab=el('div','clabel abs',box,'OUR COLLECTION');lab.style.top='200px';lab.style.left='0';lab.style.right='0';
+    const tt=el('div','ctitle abs',box,sc.en);tt.style.top='236px';tt.style.width='640px';tt.style.left='0';
+    const ur=el('div','curdu abs',box,sc.ur);ur.style.top=(sc.en.length>16?'372px':'310px');ur.style.left='0';ur.style.right='0';
+    const ct=el('div','ccount abs',box,`<b>${sc.n}</b> titles on display`);ct.style.top=(sc.en.length>16?'500px':'440px');ct.style.left='50%';ct.style.marginLeft='-130px';ct.style.width='260px';
+    const bar=el('div','abs',box);bar.style.cssText='top:186px;left:290px;height:3px;background:#f4c430;width:60px';
+    const fan=el('div','fan',d);
+    const sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.setAttribute('width',400);sv.setAttribute('height',430);sv.style.position='absolute';sv.style.left=0;sv.style.top=0;
+    sv.innerHTML=`<path d="${archPath(20,6,360,418)}" fill="rgba(255,246,133,.06)" stroke="#f4c430" stroke-opacity=".7" stroke-width="2"/><path d="${archPath(34,22,332,398)}" fill="none" stroke="#f4c430" stroke-opacity=".3" stroke-width="1"/>`;
+    fan.appendChild(sv);
+    const fbs=sc.fan.map((src,k)=>{const f=el('div','fb',fan);const im=el('img','',f);im.src=src;return f});
+    R[idx]=(u,D)=>{
+      [[bar,0.1],[lab,0.15],[tt,0.28],[ur,0.45],[ct,0.62]].forEach(([e,s])=>{const p=prog(u,s,0.55);e.style.opacity=p;e.style.transform=`translateY(${(1-p)*24}px)`});
+      bar.style.width=(60*prog(u,0.1,0.5))+'px';bar.style.left=(320-30*prog(u,0.1,0.5))+'px';
+      const p=prog(u,0.3,0.9);const ang=[-13,13,0];const dx=[-78,78,0];
+      fbs.forEach((f,k)=>{const im=f.firstChild;const w=im.naturalWidth?im.naturalWidth*300/im.naturalHeight:210;
+        f.style.marginLeft=(-w/2+dx[k]*p)+'px';f.style.transform=`rotate(${ang[k]*p}deg) translateY(${(1-prog(u,0.15,0.6))*40}px)`;f.style.opacity=prog(u,0.15,0.5)});
+      fan.style.transform=`scale(${1+0.025*cl(u/D)})`;
+    };
+  } else {
+    el('div','pbase',d);el('div','parc',d);
+    const h=el('div','hdr',d);const hl=el('img','hlogo',h);hl.src='img/zamzam-logo-horizontal-2400.png';
+    el('div','hkw',h,'<div class="a">KARACHI WORLD BOOK FAIR 2026</div><div class="b">Expo Centre · 17–21 Dec<span>STALL 58 · HALL 1</span></div>');
+    el('div','hline',d);
+    el('div','stitle',d,sc.en);el('div','sur',d,sc.ur);
+    const dots=el('div','dots',d);for(let k=1;k<=sc.pn;k++)el('i',k===sc.pi?'on':'',dots);
+    const n=sc.books.length,SW=212,G=12,ROWT=[198,660],NH=352;const r1=Math.ceil(n/2),r2=n-r1;
+    ROWT.forEach((rt,ri)=>{if(ri===1&&!r2)return;const lg=el('div','ledge',d);lg.style.top=(rt+NH)+'px';});
+    const items=sc.books.map((b,k)=>{
+      const row=k<r1?0:1,cnt=row?r2:r1,col=row?k-r1:k,tw=cnt*SW+(cnt-1)*G,x0=(720-tw)/2;
+      const s=el('div','slot',d);s.style.left=(x0+col*(SW+G))+'px';s.style.top=ROWT[row]+'px';
+      const sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.setAttribute('width',SW);sv.setAttribute('height',NH);sv.setAttribute('class','niche');
+      sv.innerHTML=`<path d="${archPath(6,4,SW-12,NH-4)}" fill="#eee7d3" stroke="#d8c98f" stroke-width="1.5"/><path d="${archPath(16,16,SW-32,NH-16)}" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1"/>`;
+      s.appendChild(sv);
+      const MW=186,MH=282;let w=MW,hh=MW*b.h/b.w;if(hh>MH){hh=MH;w=MH*b.w/b.h}
+      const bk=el('div','bk',s);bk.style.marginLeft=(-w/2)+'px';bk.style.bottom=(464-NH)+'px';
+      const inn=el('div','in',bk);const im=el('img','',inn);im.src=b.img;im.style.width=w+'px';im.style.height=hh+'px';el('div','sh',inn);
+      const t=el('div','ttl',s,b.title);
+      return {s,sv,inn,t,bk};
+    });
+    el('div','ftr',d,'<div>Visit us at <b>Stall 58, Hall 1</b> &nbsp;·&nbsp; Expo Centre, 17–21 Dec</div><div>Shop online &nbsp;·&nbsp; <b>www.zamzampublishers.com.pk</b></div>');
+    R[idx]=(u,D)=>{
+      items.forEach((it,k)=>{
+        const a=0.3+0.1*k;const p=prog(u,a,0.7);
+        const xo=eio((u-(D-0.75+0.05*k))/0.5);
+        const op=p*(1-xo);
+        it.sv.style.opacity=cl((u-0.15-0.06*k)/0.4)*(1-xo);
+        it.inn.style.opacity=op;
+        const ry=-38+26*p-4*cl((u-a)/(D-a));
+        it.inn.style.transform=`translateY(${(1-p)*46}px) translateX(${-28*xo}px) rotateY(${ry+ -10*xo}deg)`;
+        const tp=prog(u,a+0.25,0.5);it.t.style.opacity=tp*(1-xo);it.t.style.transform=`translateY(${(1-tp)*12}px)`;
+      });
+    };
+  }
+});
+window.renderAt=function(t){
+  t=((t%TOTAL)+TOTAL)%TOTAL;mosaicAt(t);
+  SCENES.forEach((sc,idx)=>{
+    const u=t-sc.start;const vis=u>=0&&u<sc.dur+0.45;
+    sc.el.style.display=vis?'block':'none';if(!vis)return;
+    sc.el.style.opacity=idx===0?1:cl(u/0.45);sc.el.style.zIndex=idx;
+    R[idx](u,sc.dur);
+  });
+};
+window.TOTAL=TOTAL;
+renderAt(0);
+</script></body></html>

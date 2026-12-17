@@ -8,3 +8,7 @@
 - Covers are the front covers from the client's Drive folder. Full back+spine+front artworks were cropped to the front (crop boxes are in `source/crop.py`).
 
 Rebuild: `python3 source/build.py`, then `node source/render.js <abs path>/index.html <framesDir> 30 97`, then encode with ffmpeg.
+
+## 9:16 version
+
+`zamzam-kwbf-2026-smd-loop-9x16-720p.mp4`: 720×1280, 30 fps, 92.4 s. It has the same 75 titles, intro, section cards, end card and music as the 16:9 version. Each page shows 6 books on two shelves of 3. Like the 16:9 version, it loops seamlessly. The template is in `source-9x16/` and uses the same `img/` and `books.json` as `source/`.
