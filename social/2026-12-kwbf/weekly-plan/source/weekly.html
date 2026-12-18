@@ -1,0 +1,170 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@700&family=Roboto+Slab:wght@600;700;800;900&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#888;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.ab{position:relative;overflow:hidden;font-family:Inter,sans-serif;color:#faf7ef;background:#1f4a42}
+.post{width:1080px;height:1350px}.story{width:1080px;height:1920px}
+.ur{font-family:'Noto Nastaliq Urdu',serif;font-weight:700;direction:rtl;line-height:2.1}
+.slab{font-family:'Roboto Slab',serif}
+.abs{position:absolute}
+.fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bg{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 40%,#2f7365,#1f4a42 55%,#12302a)}
+.arc{position:absolute;inset:0;opacity:.09;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='180'%3E%3Cpath d='M16 170V86C16 48 42 30 60 14C78 30 104 48 104 86V170' fill='none' stroke='%23f4c430' stroke-width='2'/%3E%3C/svg%3E")}
+.stripes{position:absolute;inset:-200px;background:repeating-linear-gradient(-35deg,rgba(244,196,48,.10) 0 46px,rgba(244,196,48,0) 46px 120px)}
+.grain{position:absolute;inset:0;background:url(img/grain.png);opacity:.06;mix-blend-mode:overlay}
+.pill{display:inline-flex;align-items:center;gap:14px;border-radius:999px;font-weight:800;letter-spacing:4px;white-space:nowrap}
+.dot{width:16px;height:16px;border-radius:50%;background:#e05a4f;box-shadow:0 0 0 6px rgba(224,90,79,.25)}
+/* price tag */
+.tag{position:absolute;transform-origin:50% 0}
+.tag .str{position:absolute;left:calc(50% - 3px);top:0;width:6px;height:110px;background:#faf7ef;border-radius:3px}
+.tag .body{position:absolute;left:0;right:0;top:100px;bottom:0;background:#f4c430;border-radius:34px;clip-path:polygon(50% 0,100% 18%,100% 100%,0 100%,0 18%);text-align:center;color:#1f4a42;box-shadow:inset 0 0 0 8px rgba(31,74,66,.16)}
+.tag .hole{position:absolute;left:calc(50% - 22px);top:40px;width:44px;height:44px;border-radius:50%;background:#1f4a42}
+.tag small{display:block;font-weight:800;letter-spacing:8px}
+.tag b{display:block;font-family:'Roboto Slab';font-weight:900;line-height:1;letter-spacing:-6px}
+.stamp{position:absolute;font-family:'Roboto Slab';font-weight:900;letter-spacing:12px;color:#fff685;border:8px solid #fff685;border-radius:16px;white-space:nowrap;box-shadow:inset 0 0 0 5px #1f4a42,inset 0 0 0 9px #fff685;transform:rotate(-8deg)}
+/* info bar */
+.info{position:absolute;display:flex;background:#faf7ef;border-radius:28px;color:#1f4a42;box-shadow:0 20px 50px rgba(0,0,0,.35);overflow:hidden}
+.info>div{flex:1;display:flex;align-items:center;gap:16px;padding:0 26px;border-left:2px solid #e7dfca}
+.info>div:first-child{border-left:0}
+.info svg{width:46px;height:46px;flex:none}
+.info b{display:block;font-family:'Roboto Slab';font-weight:900;font-size:32px;line-height:1.05;white-space:nowrap}
+.info span{display:block;font-weight:700;font-size:18px;letter-spacing:3px;color:#3b8476;white-space:nowrap}
+.brand{position:absolute;display:flex;align-items:center;gap:18px}
+.brand img{height:96px}
+.brand b{display:block;font-family:'Roboto Slab';font-weight:800;font-size:30px;letter-spacing:1px}
+.brand span{display:block;font-weight:600;font-size:20px;letter-spacing:2px;opacity:.8}
+.archimg{position:absolute;overflow:hidden}
+.archline{position:absolute;pointer-events:none}
+.badge{position:absolute;border-radius:50%;background:#f4c430;color:#1f4a42;text-align:center;box-shadow:0 0 0 14px rgba(244,196,48,.28),0 26px 50px rgba(0,0,0,.4)}
+.badge small{display:block;font-weight:800;letter-spacing:5px}
+.badge b{display:block;font-family:'Roboto Slab';font-weight:900;line-height:1;letter-spacing:-3px}
+.cal{position:absolute;width:330px;height:410px;border-radius:32px;background:#faf7ef;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);text-align:center}
+.cal .h{height:92px;background:#3b8476;color:#fff;font:900 46px/92px 'Roboto Slab';letter-spacing:12px}
+.cal .n{font:900 210px/1.15 'Roboto Slab';color:#1f4a42;letter-spacing:-8px}
+.cal .d{font:800 24px Inter;letter-spacing:7px;color:#3b8476;margin-top:-10px}
+</style></head><body>
+
+<!-- reusable icons -->
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="i-cal" viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="34" rx="7" fill="#3b8476"/><rect x="5" y="9" width="38" height="11" rx="5" fill="#1f4a42"/><rect x="13" y="4" width="5" height="10" rx="2.5" fill="#1f4a42"/><rect x="30" y="4" width="5" height="10" rx="2.5" fill="#1f4a42"/><rect x="12" y="25" width="7" height="6" rx="1.5" fill="#fff685"/><rect x="22" y="25" width="7" height="6" rx="1.5" fill="#faf7ef"/><rect x="12" y="33" width="7" height="6" rx="1.5" fill="#faf7ef"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 3a16 16 0 0 1 16 16c0 13-16 26-16 26S8 32 8 19A16 16 0 0 1 24 3z" fill="#f4c430" stroke="#1f4a42" stroke-width="3"/><circle cx="24" cy="19" r="6" fill="#1f4a42"/></symbol>
+ <symbol id="i-stall" viewBox="0 0 48 48"><path d="M6 18 10 6h28l4 12z" fill="#f4c430" stroke="#1f4a42" stroke-width="3" stroke-linejoin="round"/><rect x="9" y="18" width="30" height="24" rx="3" fill="#3b8476"/><rect x="19" y="27" width="10" height="15" fill="#1f4a42"/></symbol>
+ <clipPath id="arch1" clipPathUnits="objectBoundingBox"><path d="M0 1V.36C0 .2 .26 .1 .5 0C.74 .1 1 .2 1 .36V1Z"/></clipPath>
+</defs></svg>
+
+<!-- ============ POST 1: Exclusive discounts ============ -->
+<div class="ab post" id="post1"><div class="bg"></div><div class="stripes"></div><div class="arc"></div>
+ <div class="abs pill" style="left:64px;top:60px;background:#fff685;color:#1f4a42;font-size:24px;padding:14px 28px"><i class="dot"></i>KARACHI WORLD BOOK FAIR 2026</div>
+ <div class="abs slab" style="left:64px;top:140px;font-weight:900;font-size:92px;line-height:1;letter-spacing:-1px">EXCLUSIVE<br><span style="color:#fff685">EXPO</span> DISCOUNTS</div>
+ <div class="archimg" style="left:64px;top:380px;width:560px;height:700px;clip-path:url(#arch1)"><img class="fill" src="img/ph0.jpg" style="object-position:30% 30%"></div>
+ <svg class="archline" style="left:44px;top:352px" width="600" height="748" viewBox="0 0 600 748"><path d="M4 744V262C4 140 150 74 300 6C450 74 596 140 596 262V744" fill="none" stroke="#f4c430" stroke-width="4"/></svg>
+ <div class="tag" style="left:650px;top:300px;width:360px;height:520px;transform:rotate(6deg)"><div class="str"></div><div class="body"><i class="hole"></i>
+  <div style="padding-top:120px"><small style="font-size:30px">UP TO</small><b style="font-size:156px;margin:6px 0">60%</b><small style="font-size:52px;letter-spacing:16px">OFF</small></div></div></div>
+ <div class="stamp" style="left:70px;top:1030px;font-size:38px;padding:8px 26px 8px 38px;transform:rotate(-6deg);background:rgba(31,74,66,.85)">SELECTED BOOKS</div>
+ <div class="abs ur" style="left:630px;right:30px;top:820px;text-align:center;font-size:38px;color:#faf7ef;white-space:nowrap">منتخب کتابوں پر<br><span style="color:#fff685;font-size:42px">ساٹھ فیصد تک رعایت</span></div>
+ <div class="info" style="left:64px;right:64px;bottom:60px;height:130px">
+  <div><svg><use href="#i-cal"/></svg><div><span>ON NOW</span><b>18–21 DEC</b></div></div>
+  <div><svg><use href="#i-pin"/></svg><div><span>KARACHI</span><b>EXPO CENTRE</b></div></div>
+  <div><svg><use href="#i-stall"/></svg><div><span>HALL 1</span><b>STALL 58</b></div></div></div>
+ <div class="grain"></div></div>
+
+<!-- ============ POST 2: It's your turn ============ -->
+<div class="ab post" id="post2"><img class="fill" src="img/ph2.jpg" style="object-position:50% 30%">
+ <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(18,48,42,.55) 0%,rgba(18,48,42,0) 22%,rgba(18,48,42,0) 40%,rgba(18,48,42,.92) 66%,#12302a 100%)"></div>
+ <div class="abs pill" style="left:56px;top:56px;background:#faf7ef;color:#1f4a42;font-size:24px;padding:14px 28px"><i class="dot"></i>LIVE NOW · HALL 1 · STALL 58</div>
+ <div class="brand" style="right:56px;top:40px"><img src="img/emblem.svg"></div>
+ <div class="abs ur" style="left:40px;right:40px;top:680px;text-align:center;font-size:58px;color:#faf7ef;text-shadow:0 6px 24px rgba(0,0,0,.5)">لوگ پہنچ چکے ہیں…</div>
+ <div class="abs ur" style="left:40px;right:40px;top:820px;text-align:center;font-size:100px;color:#fff685;text-shadow:0 6px 30px rgba(0,0,0,.5)">اب آپ کی باری!</div>
+ <div class="abs" style="left:0;right:0;top:1100px;text-align:center;font-weight:800;font-size:28px;letter-spacing:6px;color:#e4f0ec">THE FAIR IS BUZZING · NOW IT'S YOUR TURN</div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:1170px;background:#f4c430;color:#1f4a42;font-size:30px;padding:20px 40px">UP TO 60% OFF ON SELECTED BOOKS</div>
+ <div class="abs" style="left:0;right:0;bottom:36px;text-align:center;font-weight:700;font-size:22px;letter-spacing:4px;color:#c9ddd6">KARACHI WORLD BOOK FAIR · EXPO CENTRE · 18–21 DEC</div>
+ <div class="grain"></div></div>
+
+<!-- ============ POST 3: Everything under one stall ============ -->
+<div class="ab post" id="post3" style="background:#faf7ef;color:#1f4a42">
+ <div class="abs" style="left:64px;top:56px;font-weight:800;font-size:24px;letter-spacing:6px;color:#3b8476">ONE STALL · EVERY SHELF YOU NEED</div>
+ <div class="abs slab" style="left:64px;top:100px;font-weight:900;font-size:76px;line-height:1.02;letter-spacing:-1px">From the Quran to<br><span style="background:linear-gradient(transparent 70%,#f4c430 70% 92%,transparent 92%)">kids' books</span> at Stall 58</div>
+ <div class="abs" style="left:64px;right:64px;top:300px;height:780px">
+  <div class="abs" style="left:0;top:0;width:466px;height:380px;border-radius:26px;overflow:hidden"><img class="fill" src="img/c_quran.jpg" style="object-position:50% 35%"></div>
+  <div class="abs" style="right:0;top:0;width:466px;height:380px;border-radius:26px;overflow:hidden"><img class="fill" src="img/c_tafsir.jpg" style="object-position:50% 40%"></div>
+  <div class="abs" style="left:0;bottom:0;width:466px;height:380px;border-radius:26px;overflow:hidden"><img class="fill" src="img/c_hadith.jpg" style="object-position:50% 40%"></div>
+  <div class="abs" style="right:0;bottom:0;width:466px;height:380px;border-radius:26px;overflow:hidden"><img class="fill" src="img/c_kids.jpg" style="object-position:50% 45%"></div>
+  <div class="abs ur" style="left:24px;top:270px;background:#1f4a42;color:#fff685;border-radius:22px;font-size:34px;padding:0 26px 10px;line-height:1.9">قرآنِ مجید</div>
+  <div class="abs ur" style="right:24px;top:270px;background:#1f4a42;color:#fff685;border-radius:22px;font-size:34px;padding:0 26px 10px;line-height:1.9">تفاسیر</div>
+  <div class="abs ur" style="left:24px;bottom:22px;background:#1f4a42;color:#fff685;border-radius:22px;font-size:34px;padding:0 26px 10px;line-height:1.9">احادیث</div>
+  <div class="abs ur" style="right:24px;bottom:22px;background:#1f4a42;color:#fff685;border-radius:22px;font-size:34px;padding:0 26px 10px;line-height:1.9">بچوں کی کتابیں</div>
+  <div class="badge" style="left:351px;top:250px;width:250px;height:250px;padding-top:52px;border:8px solid #faf7ef"><small style="font-size:22px">UP TO</small><b style="font-size:92px;margin:6px 0">60%</b><small style="font-size:26px;letter-spacing:8px">OFF</small></div>
+ </div>
+ <div class="abs" style="left:0;right:0;bottom:0;height:230px;background:#1f4a42;color:#faf7ef"><div class="abs" style="left:0;right:0;top:0;height:10px;background:#f4c430"></div>
+  <div class="abs" style="left:64px;top:50px"><div class="slab" style="font-weight:900;font-size:46px;color:#fff685">HALL 1 · STALL 58</div><div style="margin-top:10px;font-weight:700;font-size:24px;letter-spacing:3px">EXPO CENTRE KARACHI · 18–21 DEC</div><div style="margin-top:8px;font-weight:600;font-size:22px;color:#c9ddd6">On selected books</div></div>
+  <div class="brand" style="right:64px;top:50px"><img src="img/emblem.svg" style="height:130px"></div></div>
+</div>
+
+<!-- ============ POST 4: Family weekend ============ -->
+<div class="ab post" id="post4"><div class="bg"></div><div class="arc"></div>
+ <div class="archimg" style="right:56px;top:150px;width:520px;height:900px;clip-path:url(#arch1)"><img class="fill" src="img/kidsT.jpg" style="object-position:50% 40%"></div>
+ <svg class="archline" style="right:36px;top:122px" width="560" height="948" viewBox="0 0 560 948"><path d="M4 944V328C4 180 140 94 280 6C420 94 556 180 556 328V944" fill="none" stroke="#f4c430" stroke-width="4"/></svg>
+ <div class="abs" style="left:64px;top:110px;font-weight:800;font-size:24px;letter-spacing:6px;color:#fff685">THIS WEEKEND</div>
+ <div class="abs slab" style="left:64px;top:150px;width:470px;font-weight:900;font-size:82px;line-height:1.02;letter-spacing:-1px">Bring the<br>family to<br><span style="color:#fff685">Stall 58</span></div>
+ <div class="abs ur" style="left:40px;width:440px;top:470px;text-align:right;font-size:40px;color:#faf7ef">بچوں کے لیے<br><span style="color:#fff685;font-size:46px">دلچسپ اسلامی کتابیں</span></div>
+ <div class="abs" style="left:64px;top:770px;display:flex;gap:18px">
+  <div class="cal" style="position:relative;width:200px;height:240px;border-radius:24px"><div class="h" style="height:60px;font-size:28px;line-height:60px;letter-spacing:8px">SAT</div><div class="n" style="font-size:120px">19</div><div class="d" style="font-size:16px;margin-top:-4px">DECEMBER</div></div>
+  <div class="cal" style="position:relative;width:200px;height:240px;border-radius:24px"><div class="h" style="height:60px;font-size:28px;line-height:60px;letter-spacing:8px;background:#b38a1e">SUN</div><div class="n" style="font-size:120px">20</div><div class="d" style="font-size:16px;margin-top:-4px">DECEMBER</div></div></div>
+ <div class="badge" style="left:820px;top:930px;width:210px;height:210px;padding-top:44px"><small style="font-size:18px">UP TO</small><b style="font-size:78px;margin:4px 0">60%</b><small style="font-size:22px;letter-spacing:7px">OFF</small></div>
+ <div class="info" style="left:64px;right:64px;bottom:60px;height:130px">
+  <div><svg><use href="#i-cal"/></svg><div><span>OPEN TILL</span><b>21 DEC</b></div></div>
+  <div><svg><use href="#i-pin"/></svg><div><span>KARACHI</span><b>EXPO CENTRE</b></div></div>
+  <div><svg><use href="#i-stall"/></svg><div><span>HALL 1</span><b>STALL 58</b></div></div></div>
+ <div class="grain"></div></div>
+
+<!-- ============ STORY 1 (Instagram): 60% OFF ============ -->
+<div class="ab story" id="story1"><div class="bg"></div><div class="stripes"></div><div class="arc"></div>
+ <div class="abs" style="left:0;right:0;top:250px;text-align:center;font-weight:800;font-size:30px;letter-spacing:8px;color:#e4f0ec">KARACHI EXPO BOOK FAIR</div>
+ <div class="abs ur" style="left:0;right:0;top:340px;text-align:center;font-size:110px;color:#fff685;text-shadow:0 0 50px rgba(244,196,48,.4)">خاص پیشکش!</div>
+ <div class="tag" style="left:290px;top:600px;width:500px;height:720px;transform:rotate(-5deg)"><div class="str" style="height:140px"></div><div class="body" style="top:130px"><i class="hole" style="top:50px;width:56px;height:56px;left:calc(50% - 28px)"></i>
+  <div style="padding-top:170px"><small style="font-size:42px">UP TO</small><b style="font-size:220px;margin:8px 0">60%</b><small style="font-size:68px;letter-spacing:22px">OFF</small></div></div></div>
+ <div class="stamp" style="left:50%;top:1270px;transform:translateX(-50%) rotate(-7deg);font-size:76px;padding:10px 36px 10px 50px">EXCLUSIVE</div>
+ <div class="abs ur" style="left:0;right:0;top:1410px;text-align:center;font-size:56px">منتخب کتابوں پر</div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:1560px;background:#faf7ef;color:#1f4a42;font-size:34px;padding:22px 44px">HALL 1 · STALL 58 · EXPO CENTRE</div>
+ <div class="grain"></div></div>
+
+<!-- ============ STORY 2: Find us ============ -->
+<div class="ab story" id="story2"><img class="abs" src="img/ph0.jpg" style="left:0;top:0;width:1080px;height:1300px;object-fit:cover;object-position:50% 20%">
+ <div class="abs" style="left:0;right:0;top:0;height:1320px;background:linear-gradient(180deg,rgba(18,48,42,.55),rgba(18,48,42,0) 20%,rgba(18,48,42,0) 70%,#1f4a42 100%)"></div>
+ <div class="abs" style="left:0;right:0;top:1300px;bottom:0;background:#1f4a42"></div><div class="arc" style="top:1300px"></div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:250px;background:#fff685;color:#1f4a42;font-size:32px;padding:18px 36px"><i class="dot"></i>WE'RE AT THE BOOK FAIR</div>
+ <div class="abs" style="left:70px;right:70px;top:1110px;height:520px;background:#faf7ef;border-radius:40px;color:#1f4a42;box-shadow:0 40px 80px rgba(0,0,0,.45)">
+  <svg class="abs" style="left:50px;top:60px;width:130px;height:130px"><use href="#i-pin"/></svg>
+  <div class="abs" style="left:210px;top:56px"><div style="font-weight:800;font-size:28px;letter-spacing:6px;color:#3b8476">KARACHI WORLD BOOK FAIR</div><div class="slab" style="font-weight:900;font-size:72px;line-height:1.05">EXPO CENTRE</div><div class="ur" style="font-size:40px;color:#2e6b60;line-height:1.8">ایکسپو سینٹر کراچی</div></div>
+  <div class="abs" style="left:50px;right:50px;top:330px;display:flex;gap:24px">
+   <div style="flex:1;background:#e4f0ec;border-radius:26px;text-align:center;padding:16px 0 14px"><div style="font-weight:800;font-size:24px;letter-spacing:6px;color:#3b8476">HALL</div><div class="slab" style="font-weight:900;font-size:100px;line-height:1">1</div></div>
+   <div style="flex:1.5;background:#f4c430;border-radius:26px;text-align:center;padding:16px 0 14px"><div style="font-weight:800;font-size:24px;letter-spacing:6px">STALL NO.</div><div class="slab" style="font-weight:900;font-size:100px;line-height:1">58</div></div></div></div>
+ <div class="abs" style="left:0;right:0;top:1680px;text-align:center;font-weight:700;font-size:28px;letter-spacing:3px;color:#e4f0ec">Look for the Zam Zam banner &amp; balloons 🎈</div>
+ <div class="grain"></div></div>
+
+<!-- ============ STORY 3: 18–21 December ============ -->
+<div class="ab story" id="story3"><img class="fill" src="img/ph1.jpg" style="filter:blur(14px) saturate(1.1);transform:scale(1.1)">
+ <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(18,48,42,.82),rgba(31,74,66,.75) 50%,rgba(18,48,42,.9))"></div><div class="arc"></div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:270px;background:#fff685;color:#1f4a42;font-size:34px;padding:20px 40px"><i class="dot"></i>ON NOW</div>
+ <div class="abs slab" style="left:0;right:0;top:400px;text-align:center;font-weight:900;font-size:70px;line-height:1.05">KARACHI WORLD<br><span style="color:#fff685">BOOK FAIR 2026</span></div>
+ <div class="cal" style="left:110px;top:640px"><div class="h">DEC</div><div class="n">18</div><div class="d">FRIDAY</div></div>
+ <div class="abs" style="left:470px;top:830px;width:140px;height:20px;border-radius:10px;background:#f4c430"></div>
+ <div class="cal" style="right:110px;top:640px"><div class="h" style="background:#b38a1e">DEC</div><div class="n">21</div><div class="d">MONDAY</div></div>
+ <div class="abs ur" style="left:0;right:0;top:1090px;text-align:center;font-size:56px">اٹھارہ سے اکیس دسمبر تک</div>
+ <div class="abs" style="left:0;right:0;top:1270px;text-align:center;font-weight:800;font-size:34px;letter-spacing:6px;color:#e4f0ec">4 DAYS · 1 STALL · UP TO 60% OFF</div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:1380px;background:#faf7ef;color:#1f4a42;font-size:34px;padding:22px 44px">HALL 1 · STALL 58 · EXPO CENTRE</div>
+ <div class="brand" style="left:50%;transform:translateX(-50%);top:1520px"><img src="img/emblem.svg" style="height:120px"></div>
+ <div class="grain"></div></div>
+
+<!-- ============ STORY 4: Which book are you looking for? ============ -->
+<div class="ab story" id="story4"><img class="abs" src="img/ph1.jpg" style="left:0;top:0;width:1080px;height:1100px;object-fit:cover;object-position:50% 35%">
+ <div class="abs" style="left:0;right:0;top:0;height:1120px;background:linear-gradient(180deg,rgba(18,48,42,.5),rgba(18,48,42,0) 25%,rgba(18,48,42,0) 60%,#1f4a42 100%)"></div>
+ <div class="abs" style="left:0;right:0;top:1100px;bottom:0;background:#1f4a42"></div><div class="arc" style="top:1100px"></div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:250px;background:#faf7ef;color:#1f4a42;font-size:30px;padding:18px 36px">HALL 1 · STALL 58</div>
+ <div class="abs ur" style="left:30px;right:30px;top:860px;text-align:center;font-size:76px;color:#fff685;text-shadow:0 6px 30px rgba(0,0,0,.6)">کون سی کتاب ڈھونڈ رہے ہیں؟</div>
+ <div class="abs slab" style="left:0;right:0;top:1100px;text-align:center;font-weight:800;font-size:46px">Which book are you looking for?</div>
+ <div class="abs" style="left:0;right:0;top:1175px;text-align:center;font-weight:600;font-size:28px;color:#c9ddd6">Ask us below. We'll keep it ready for you at the stall.</div>
+ <div class="abs" style="left:0;right:0;top:1660px;text-align:center;font-weight:800;font-size:26px;letter-spacing:5px;color:#fff685">UP TO 60% OFF ON SELECTED BOOKS · TILL 21 DEC</div>
+ <div class="grain"></div></div>
+
+</body></html>
