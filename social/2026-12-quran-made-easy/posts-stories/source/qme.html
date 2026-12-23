@@ -1,0 +1,186 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@700&family=Cinzel:wght@600;700;800&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#777;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.ab{position:relative;overflow:hidden;font-family:'Inter',sans-serif;color:#f5ecd3}
+.post{width:1080px;height:1350px}.story{width:1080px;height:1920px}
+.abs{position:absolute}
+.ur{font-family:'Noto Nastaliq Urdu',serif;font-weight:700;direction:rtl;line-height:2.15}
+.cz{font-family:'Cinzel',serif}
+.teal{position:absolute;inset:0;background:radial-gradient(110% 75% at 50% 40%,#2d8c94 0%,#1b5f68 48%,#0f343b 100%)}
+.cream{position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#fbf6ea,#f1e7cf 70%,#e6d8b6)}
+.rays{position:absolute;width:2600px;height:2600px;border-radius:50%;background:repeating-conic-gradient(from 3deg,rgba(255,236,170,.09) 0deg 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(closest-side,#000 8%,transparent 72%)}
+.ghost{position:absolute;opacity:.07;filter:grayscale(1) brightness(2.3)}
+.ghostd{position:absolute;opacity:.08;filter:grayscale(1) brightness(.6)}
+.grain{position:absolute;inset:0;background:url(img/grain.png);opacity:.06;mix-blend-mode:overlay}
+.vig{position:absolute;inset:0;background:radial-gradient(95% 75% at 50% 50%,transparent 60%,rgba(5,25,30,.5))}
+.gold{display:inline-block;background:linear-gradient(180deg,#ffe39a,#e2b04f);color:#14454d;border-radius:999px;box-shadow:0 0 0 8px rgba(255,214,120,.22),0 18px 40px rgba(0,0,0,.35)}
+.pill{display:inline-block;border-radius:999px;white-space:nowrap}
+.mock{position:absolute;filter:drop-shadow(0 40px 40px rgba(0,0,0,.4))}
+.dust i{position:absolute;border-radius:50%;background:#ffe6a3;box-shadow:0 0 12px 3px rgba(255,214,120,.55)}
+.spk{position:absolute}
+.foot{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:28px;align-items:center;font:700 30px/1 'Inter'}
+.foot .wa{display:inline-flex;align-items:center;gap:12px;background:rgba(0,0,0,.25);border-radius:40px;padding:12px 26px;color:#fff;font-weight:800}
+.foot svg{width:40px;height:40px}
+.foot .web{color:#ffd98a}
+.chip{display:flex;align-items:center;gap:22px;background:#f5ecd3;color:#14454d;border-radius:26px;box-shadow:0 18px 36px rgba(0,0,0,.35);direction:rtl}
+.ic{flex:none;border-radius:50%;background:#14454d;color:#ffd98a;display:flex;align-items:center;justify-content:center;font:800 30px/1 'Inter'}
+.chip b{display:block;font-family:'Noto Nastaliq Urdu';font-size:40px;line-height:2.15;white-space:nowrap}
+.chip small{display:block;margin:-4px 0 14px;font:800 17px/1.2 'Inter';letter-spacing:2px;color:#2d8c94;direction:ltr;text-align:right}
+.rib{position:absolute;background:#c0262d;color:#fff;font:800 24px/1 'Inter';letter-spacing:4px;padding:14px 30px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.card{position:absolute;background:#fff;border:10px solid #fff;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.4);overflow:visible}
+.card img{display:block;width:100%;border-radius:6px}
+.num{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#e2b04f;color:#14454d;font:900 34px/64px 'Inter';text-align:center;border:4px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.35)}
+.hl{position:absolute;border-radius:8px}
+.p1c .chip b{font-size:34px}.p1c .ic{width:68px!important;height:68px!important;font-size:26px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="spk" viewBox="0 0 100 100"><path d="M50 0C55 36 64 45 100 50C64 55 55 64 50 100C45 64 36 55 0 50C36 45 45 36 50 0Z" fill="#f1d27a"/></symbol>
+ <symbol id="cap" viewBox="0 0 100 100"><path d="M50 18L4 38l46 20 46-20z" fill="currentColor"/><path d="M24 50v18c0 8 12 14 26 14s26-6 26-14V50L50 62z" fill="currentColor"/><path d="M88 41v26" stroke="currentColor" stroke-width="4"/><circle cx="88" cy="70" r="5" fill="currentColor"/></symbol>
+ <symbol id="board" viewBox="0 0 100 100"><rect x="10" y="14" width="80" height="54" rx="6" fill="none" stroke="currentColor" stroke-width="7"/><path d="M24 34h40M24 48h26" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M38 68l-10 20M62 68l10 20" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></symbol>
+ <symbol id="youth" viewBox="0 0 100 100"><circle cx="50" cy="30" r="17" fill="currentColor"/><path d="M18 92c0-20 14-34 32-34s32 14 32 34z" fill="currentColor"/></symbol>
+ <symbol id="home" viewBox="0 0 100 100"><path d="M50 12L8 48h12v40h24V64h12v24h24V48h12z" fill="currentColor"/></symbol>
+ <symbol id="wa" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z" fill="#25d366"/><path d="M11.5 9.5c-.3-.6-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.4-1.2c-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7z" fill="#fff"/></symbol>
+</defs></svg>
+
+<!-- ============ POST 1: hero ============ -->
+<div class="ab post" id="post1">
+ <div class="teal"></div><div class="rays" style="left:-1060px;top:-600px"></div>
+ <img class="ghost" src="img/med.png" style="left:420px;top:760px;width:900px">
+ <div class="abs ur" style="left:0;right:0;top:30px;text-align:center;font-size:56px;color:#cfe8e6">قرآنِ مجید کو صرف پڑھیں نہیں…</div>
+ <div class="abs ur" style="left:0;right:0;top:205px;text-align:center;font-size:80px"><span class="gold" style="padding:0 50px">سمجھیں بھی!</span></div>
+ <img class="mock" src="img/mock.png" style="left:40px;top:410px;width:540px">
+ <div class="abs p1c" style="left:600px;top:440px;width:450px;display:flex;flex-direction:column;gap:22px">
+  <div class="chip" style="padding:6px 22px"><div class="ic" style="width:74px;height:74px">114</div><div><b>مکمل قرآنِ مجید</b><small>AL FATIHA – AN NAAS</small></div></div>
+  <div class="chip" style="padding:6px 22px"><div class="ic" style="width:74px;height:74px">EN</div><div><b>آسان انگریزی ترجمہ</b><small>SIMPLE TRANSLATION</small></div></div>
+  <div class="chip" style="padding:6px 22px"><div class="ic" style="width:74px;height:74px">( )</div><div><b>بریکٹ میں وضاحت</b><small>NOTES WITH EVERY VERSE</small></div></div>
+  <div class="chip" style="padding:6px 22px"><div class="ic" style="width:74px;height:74px">A–Z</div><div><b>موضوعاتی انڈیکس</b><small>SUBJECT INDEX</small></div></div>
+ </div>
+ <div class="rib" style="right:40px;top:1120px">NEW REVISED EDITION</div>
+ <div class="foot" style="top:1250px"><span class="wa"><svg><use href="#wa"/></svg>0302 8478552</span><span class="web">zamzampublishers.com.pk</span></div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- ============ POST 2: inside the page ============ -->
+<div class="ab post" id="post2" style="color:#14454d">
+ <div class="cream"></div><img class="ghostd" src="img/med.png" style="left:-260px;top:820px;width:760px">
+ <div class="abs cz" style="left:0;right:0;top:56px;text-align:center;font-size:30px;font-weight:800;letter-spacing:8px;color:#2d8c94">INSIDE EVERY PAGE</div>
+ <div class="abs ur" style="left:0;right:0;top:84px;text-align:center;font-size:62px;color:#14454d">ہر آیت — آسان اور واضح</div>
+ <div class="card" style="left:90px;top:270px;width:900px;transform:rotate(-1.2deg)">
+  <img src="img/pg_top.jpg">
+  <div class="hl" style="left:228px;top:212px;width:488px;height:48px;border:4px solid #e2b04f"></div>
+  <div class="hl" style="left:260px;top:189px;width:280px;height:30px;border:4px solid #c0262d"></div>
+  <div class="hl" style="left:86px;top:272px;width:366px;height:22px;background:rgba(255,214,100,.45);mix-blend-mode:multiply"></div>
+  <div class="num" style="left:748px;top:236px">1</div>
+  <div class="num" style="left:52px;top:283px">2</div>
+  <div class="num" style="left:572px;top:190px">3</div>
+ </div>
+ <div class="abs" style="left:110px;top:840px;width:860px;display:flex;flex-direction:column;gap:14px">
+  <div class="chip" style="padding:4px 26px;background:#fff"><div class="ic" style="width:66px;height:66px;background:#e2b04f;color:#14454d">1</div><div><b>عربی متن</b><small>THE ARABIC TEXT OF EVERY VERSE</small></div></div>
+  <div class="chip" style="padding:4px 26px;background:#fff"><div class="ic" style="width:66px;height:66px;background:#e2b04f;color:#14454d">2</div><div><b>آسان اور رواں انگریزی ترجمہ</b><small>SIMPLE, FLOWING ENGLISH TRANSLATION</small></div></div>
+  <div class="chip" style="padding:4px 26px;background:#fff"><div class="ic" style="width:66px;height:66px;background:#e2b04f;color:#14454d">3</div><div><b>بریکٹ میں مختصر وضاحت</b><small>SHORT EXPLANATORY NOTES IN BRACKETS</small></div></div>
+ </div>
+ <div class="foot" style="top:1292px;color:#14454d"><span class="cz" style="font-weight:800;letter-spacing:3px">QURAAN MADE EASY</span><span style="color:#2d8c94">zamzampublishers.com.pk</span></div>
+ <div class="grain"></div>
+</div>
+
+<!-- ============ POST 3: features + credits ============ -->
+<div class="ab post" id="post3">
+ <div class="teal"></div><div class="rays" style="left:-760px;top:-1500px"></div>
+ <img class="ghost" src="img/med.png" style="left:-300px;top:900px;width:800px">
+ <div class="abs cz" style="left:0;right:0;top:70px;text-align:center;font-size:84px;font-weight:700;letter-spacing:3px">QURAAN</div>
+ <div class="abs cz" style="left:0;right:0;top:168px;text-align:center;font-size:36px;font-weight:700;letter-spacing:10px;color:#ffd98a">MADE EASY</div>
+ <div class="abs ur" style="left:0;right:0;top:206px;text-align:center;font-size:46px;color:#cfe8e6">اس کتاب میں کیا خاص ہے؟</div>
+ <div class="abs" style="left:70px;top:390px;width:940px;display:grid;grid-template-columns:1fr 1fr;gap:28px">
+  <div class="chip" style="flex-direction:column;align-items:center;text-align:center;padding:30px 20px 24px;gap:6px"><div class="ic" style="width:96px;height:96px;font-size:36px">114</div><b>مکمل قرآنِ مجید</b><small style="text-align:center">SURAH AL FATIHA – SURAH AN NAAS</small></div>
+  <div class="chip" style="flex-direction:column;align-items:center;text-align:center;padding:30px 20px 24px;gap:6px"><div class="ic" style="width:96px;height:96px;font-size:36px">EN</div><b>آسان انگریزی ترجمہ</b><small style="text-align:center">ARABIC TEXT + ENGLISH TRANSLATION</small></div>
+  <div class="chip" style="flex-direction:column;align-items:center;text-align:center;padding:30px 20px 24px;gap:6px"><div class="ic" style="width:96px;height:96px;font-size:36px">( )</div><b>بریکٹ میں وضاحت</b><small style="text-align:center">SHORT NOTES WITH EVERY VERSE</small></div>
+  <div class="chip" style="flex-direction:column;align-items:center;text-align:center;padding:30px 20px 24px;gap:6px"><div class="ic" style="width:96px;height:96px;font-size:30px">A–Z</div><b>فہرست اور انڈیکس</b><small style="text-align:center">CONTENTS + DETAILED SUBJECT INDEX</small></div>
+ </div>
+ <div class="abs" style="left:110px;right:110px;top:1000px;text-align:center;border-top:3px solid #e2b04f;border-bottom:3px solid #e2b04f;padding:22px 0 24px">
+  <div style="font:700 20px/1.4 'Inter';letter-spacing:4px;color:#ffd98a">TRANSLATED BY</div>
+  <div class="cz" style="font-size:38px;font-weight:700;margin-bottom:14px">MOULANA ISMAIL EBRAHIM</div>
+  <div style="font:700 19px/1.5 'Inter';letter-spacing:3px;color:#ffd98a">PREPARED BY THE ISLAMIC RESEARCH ORGANIZATION<br>UNDER THE SUPERVISION OF</div>
+  <div class="cz" style="font-size:34px;font-weight:700">MUFTI AFZAL HOOSEN ELIAS <span style="font:600 22px 'Inter';color:#cfe8e6">(rahimahullah)</span></div>
+ </div>
+ <div class="foot" style="top:1268px"><span class="wa"><svg><use href="#wa"/></svg>0302 8478552</span><span class="web">zamzampublishers.com.pk</span></div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- ============ POST 4: for every home ============ -->
+<div class="ab post" id="post4">
+ <img class="abs" src="img/q1.jpg" style="left:-860px;top:-60px;width:1960px">
+ <div class="abs" style="inset:0;background:linear-gradient(180deg,transparent 52%,rgba(15,52,59,.85) 70%,#0f343b 84%)"></div>
+ <div class="abs ur" style="left:0;right:0;top:850px;text-align:center;font-size:52px">یہ کتاب</div>
+ <div class="abs ur" style="left:0;right:0;top:1000px;text-align:center;font-size:72px"><span class="gold" style="padding:0 44px">ہر گھر کی ضرورت</span></div>
+ <div class="abs" style="left:0;right:0;top:1172px;display:flex;justify-content:center;gap:18px">
+  <span class="pill" style="background:rgba(245,236,211,.14);border:2px solid rgba(255,217,138,.6);padding:12px 26px;font:800 22px 'Inter';letter-spacing:2px"><svg style="width:26px;height:26px;vertical-align:-5px;color:#ffd98a;margin-right:8px"><use href="#cap"/></svg>STUDENTS</span>
+  <span class="pill" style="background:rgba(245,236,211,.14);border:2px solid rgba(255,217,138,.6);padding:12px 26px;font:800 22px 'Inter';letter-spacing:2px"><svg style="width:26px;height:26px;vertical-align:-5px;color:#ffd98a;margin-right:8px"><use href="#board"/></svg>TEACHERS</span>
+  <span class="pill" style="background:rgba(245,236,211,.14);border:2px solid rgba(255,217,138,.6);padding:12px 26px;font:800 22px 'Inter';letter-spacing:2px"><svg style="width:26px;height:26px;vertical-align:-5px;color:#ffd98a;margin-right:8px"><use href="#home"/></svg>FAMILIES</span>
+ </div>
+ <div class="foot" style="top:1262px"><span class="gold" style="padding:16px 34px;font:900 28px/1 'Inter';letter-spacing:2px;box-shadow:none">ORDER NOW</span><span class="wa"><svg><use href="#wa"/></svg>0302 8478552</span></div>
+ <div class="grain"></div>
+</div>
+
+<!-- ============ STORY 1: hook ============ -->
+<div class="ab story" id="story1">
+ <div class="teal"></div><div class="rays" style="left:-760px;top:-80px"></div>
+ <img class="ghost" src="img/med.png" style="left:-200px;top:1300px;width:1000px">
+ <div class="abs ur" style="left:0;right:0;top:250px;text-align:center;font-size:60px;color:#cfe8e6">کیا آپ قرآنِ مجید کو</div>
+ <div class="abs ur" style="left:0;right:0;top:370px;text-align:center;font-size:60px;color:#cfe8e6">صرف <span style="position:relative;display:inline-block">پڑھنا<i style="position:absolute;left:-8px;right:-8px;top:58%;height:8px;border-radius:4px;background:#e2524a"></i></span> نہیں…</div>
+ <div class="abs ur" style="left:0;right:0;top:510px;text-align:center;font-size:76px"><span class="gold" style="padding:0 44px">سمجھنا بھی چاہتے ہیں؟</span></div>
+ <img class="mock" src="img/mock.png" style="left:250px;top:760px;width:580px">
+ <div class="abs" style="left:0;right:0;top:1660px;text-align:center"><span class="pill cz" style="background:#f5ecd3;color:#1b5f68;padding:16px 36px;font-size:30px;font-weight:800;letter-spacing:2px">QURAAN MADE EASY</span></div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- ============ STORY 2: peek inside ============ -->
+<div class="ab story" id="story2" style="color:#14454d">
+ <div class="cream"></div><img class="ghostd" src="img/med.png" style="left:400px;top:1350px;width:900px">
+ <div class="abs cz" style="left:0;right:0;top:260px;text-align:center;font-size:30px;font-weight:800;letter-spacing:8px;color:#2d8c94">PEEK INSIDE</div>
+ <div class="abs ur" style="left:0;right:0;top:290px;text-align:center;font-size:66px">ایک صفحہ، تین آسانیاں</div>
+ <div class="card" style="left:50px;top:520px;width:980px;transform:rotate(-1deg)">
+  <img src="img/p1.jpg" style="height:560px;object-fit:cover;object-position:50% 30%">
+  <div class="hl" style="left:248px;top:178px;width:532px;height:50px;border:4px solid #e2b04f"></div>
+  <div class="hl" style="left:94px;top:249px;width:398px;height:24px;background:rgba(255,214,100,.5);mix-blend-mode:multiply"></div>
+  <div class="hl" style="left:284px;top:158px;width:306px;height:34px;border:4px solid #c0262d"></div>
+  <div class="num" style="left:812px;top:210px">1</div>
+  <div class="num" style="left:60px;top:262px">2</div>
+  <div class="num" style="left:622px;top:166px">3</div>
+ </div>
+ <div class="abs" style="left:100px;top:1170px;width:880px;display:flex;flex-direction:column;gap:22px">
+  <div class="chip" style="padding:6px 28px;background:#fff"><div class="ic" style="width:72px;height:72px;background:#e2b04f;color:#14454d">1</div><div><b>عربی متن</b><small>ARABIC TEXT</small></div></div>
+  <div class="chip" style="padding:6px 28px;background:#fff"><div class="ic" style="width:72px;height:72px;background:#e2b04f;color:#14454d">2</div><div><b>آسان انگریزی ترجمہ</b><small>SIMPLE ENGLISH TRANSLATION</small></div></div>
+  <div class="chip" style="padding:6px 28px;background:#fff"><div class="ic" style="width:72px;height:72px;background:#e2b04f;color:#14454d">3</div><div><b>بریکٹ میں مختصر وضاحت</b><small>NOTES IN BRACKETS</small></div></div>
+ </div>
+ <div class="grain"></div>
+</div>
+
+<!-- ============ STORY 3: who is it for ============ -->
+<div class="ab story" id="story3">
+ <div class="teal"></div><div class="rays" style="left:-760px;top:-300px"></div>
+ <img class="ghost" src="img/med.png" style="left:300px;top:1250px;width:1000px">
+ <div class="abs ur" style="left:0;right:0;top:250px;text-align:center;font-size:72px;color:#ffd98a">یہ کتاب کس کے لیے؟</div>
+ <div class="abs cz" style="left:0;right:0;top:420px;text-align:center;font-size:30px;font-weight:700;letter-spacing:6px">WHO IS IT FOR?</div>
+ <div class="abs" style="left:110px;top:540px;width:860px;display:flex;flex-direction:column;gap:34px">
+  <div class="chip" style="padding:18px 40px"><svg class="ic" style="width:130px;height:130px;padding:22px"><use href="#cap"/></svg><div><b style="font-size:66px">طلبہ</b><small>STUDENTS</small></div></div>
+  <div class="chip" style="padding:18px 40px"><svg class="ic" style="width:130px;height:130px;padding:22px"><use href="#board"/></svg><div><b style="font-size:66px">اساتذہ</b><small>TEACHERS</small></div></div>
+  <div class="chip" style="padding:18px 40px"><svg class="ic" style="width:130px;height:130px;padding:22px"><use href="#youth"/></svg><div><b style="font-size:66px">نوجوان</b><small>YOUTH LEARNING IN ENGLISH</small></div></div>
+  <div class="chip" style="padding:18px 40px"><svg class="ic" style="width:130px;height:130px;padding:22px"><use href="#home"/></svg><div><b style="font-size:66px">ہر گھر</b><small>EVERY HOME</small></div></div>
+ </div>
+ <div class="abs ur" style="left:0;right:0;top:1500px;text-align:center;font-size:44px;color:#cfe8e6">جسے قرآن سمجھنے کا شوق ہو، اسے ٹیگ کریں 👇</div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- ============ STORY 4: order now ============ -->
+<div class="ab story" id="story4">
+ <div class="teal"></div><div class="rays" style="left:-760px;top:-600px"></div>
+ <img class="ghost" src="img/med.png" style="left:-300px;top:1350px;width:900px">
+ <div class="rib" style="left:0;top:270px;padding-left:60px">NEW REVISED EDITION</div>
+ <img class="mock" src="img/mock.png" style="left:220px;top:360px;width:640px">
+ <div class="abs" style="left:0;right:0;top:1380px;text-align:center"><span class="gold" style="padding:28px 70px;font:900 64px/1 'Inter';letter-spacing:4px">ORDER NOW</span></div>
+ <div class="abs ur" style="left:0;right:0;top:1490px;text-align:center;font-size:54px">آج ہی آرڈر کریں</div>
+ <div class="foot" style="top:1660px;flex-direction:column;gap:20px"><span class="wa" style="font-size:44px"><svg style="width:52px;height:52px"><use href="#wa"/></svg>0302 8478552</span><span class="web" style="font-size:34px">zamzampublishers.com.pk</span></div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+</body></html>
