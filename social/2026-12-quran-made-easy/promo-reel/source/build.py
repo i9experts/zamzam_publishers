@@ -12,7 +12,7 @@ function mkKit(){ const st=document.createElement('div'); st.style.cssText='posi
 }
 const kit={scene(id,def){ const k=mkKit(); def.init&&def.init(k); def.root=k.stage; OUT.push({root:k.stage, render:(t)=>def.render(t,k)}); }, seg, lerp, eo, ei, eio, eob, clamp01};
 '''
-css=open('reel.css').read(); body=open('body.html').read()
+css=open('reel.css').read(); _m='url(data:image/png;base64,'+base64.b64encode(open('img/mock.png','rb').read()).decode()+')'; css=css.replace('mask:url(img/mock.png)','mask:'+_m); body=open('body.html').read()
 html=f'''<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cinzel:wght@500;700;800&family=Baloo+2:wght@600;700;800&family=Noto+Nastaliq+Urdu:wght@700&family=Roboto+Slab:wght@400;700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>{css}

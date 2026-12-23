@@ -1,7 +1,7 @@
 # Quraan Made Easy: promo reel
 
 - **File:** `quraan-made-easy-promo-720p.mp4`. 720×1280 (9:16), 60 s, 30 fps, H.264 + AAC.
-- **Voice-over:** ElevenLabs, Danish Tufail (Urdu, warm and inspiring), sped up ×1.1. The raw take is `voiceover-danish-tufail-urdu.mp3`.
+- **Voice-over:** ElevenLabs, Danish Tufail (Urdu, warm and inspiring), sped up ×1.1. "Quraan Made Easy" (4.9–7.6 s of the take) is a separate pickup line written in English so it is pronounced correctly. `voiceover-danish-tufail-urdu.mp3` is the patched take before speed-up.
 - **Music:** "My Heart Calls Ya Allah", kept low under the voice and brought up for the outro.
 - **Artwork and footage:** the front cover, the jacket spine, the 3D mockup, inside pages 71–76 and the flip-through video, all from the client's Drive folder. The medallion was cut out of the cover with `cut.py` (OpenCV GrabCut).
 
@@ -17,7 +17,7 @@
 | 20.5–29.5 s | Title page from the flip-through video in a frame. Nameplates for the translator, the Islamic Research Organization and Mufti Afzal Hoosen Elias |
 | 29.5–38.4 s | 3D carousel of video cards: new revised edition, full contents, detailed subject index with a moving magnifier |
 | 38.4–45.6 s | "یہ کتاب کس کے لیے؟" Students, teachers and youth cards fly in over the page wall. Then the 3D mockup photo: "یہ کتاب ہر گھر کی ضرورت" |
-| 45.6–53 s | "قرآن کو سمجھیں · اس پر عمل کریں · زندگی روشن کریں", then the spinning 3D book, ORDER NOW, WhatsApp and the website |
+| 45.6–53 s | "قرآن کو سمجھیں · اس پر عمل کریں · زندگی روشن کریں", then the spinning paperback book mockup (rendered by `source/mock.py` from the cover and jacket spine), ORDER NOW, WhatsApp and the website |
 | 53–60 s | Zam Zam logo outro |
 
 ## Rebuild

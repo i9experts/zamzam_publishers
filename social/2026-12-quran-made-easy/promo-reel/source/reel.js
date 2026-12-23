@@ -141,8 +141,10 @@ window.renderAt=async function(t){
       e.style.opacity=clamp01(p*3); e.style.filter='blur('+((1-eo(p))*14).toFixed(1)+'px)'; e.style.transform='scale('+lerp(1.5,1,eob(p,1.2)).toFixed(3)+')';});
     $('.m2 span').style.boxShadow='0 0 '+(30+30*Math.sin(t*3)).toFixed(0)+'px rgba(255,214,120,.6)';
     const mo=eio(seg(t,L.cta-0.5,L.cta)); $('.mw').style.opacity=1-mo; $('.mw').style.transform='translateY('+(-200*mo).toFixed(1)+'px)';
-    const bp=seg(t,L.cta-0.35,L.cta+0.6); $('.bk3').style.opacity=clamp01(bp*4); $('.bk3').style.transform='translateY('+lerp(500,0,eo(bp)).toFixed(1)+'px)';
-    $('.bk').style.transform='translateY('+(Math.sin(t*2)*6).toFixed(1)+'px) rotateY('+(lerp(-160,24,eob(bp,1.1))+Math.sin(t*1.4)*5).toFixed(2)+'deg) rotateX('+(4+Math.sin(t*1.1)*2).toFixed(2)+'deg)';
+    const bp=seg(t,L.cta-0.35,L.cta+0.6); const fl=Math.sin(t*1.8)*8;
+    $('.bk3').style.opacity=clamp01(bp*4);
+    $('.bk3').style.transform='translateY('+(lerp(520,0,eob(bp,1.15))+fl).toFixed(1)+'px) scale('+lerp(0.7,1,eo(bp)).toFixed(3)+') rotate('+(lerp(-8,0,eo(bp))+Math.sin(t*1.2)*0.8).toFixed(2)+'deg)';
+    $('.bsh').style.transform='scaleX('+(1-fl/80).toFixed(3)+')';
     $('.shine').style.backgroundPosition=(lerp(120,-30,eio(seg(t,L.cta+0.6,L.cta+1.5))))+'% 0';
     popS($('.cta'),t,L.cta+0.25,0.5,2,'translateX(-50%)');
     rise($('.ccta'),t,L.cta+0.45,0.4,20);
