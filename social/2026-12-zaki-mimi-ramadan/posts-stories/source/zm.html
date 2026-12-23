@@ -1,0 +1,169 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@700&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#777;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.ab{position:relative;overflow:hidden;font-family:'Baloo 2',sans-serif;color:#4b347f}
+.post{width:1080px;height:1350px}.story{width:1080px;height:1920px}
+.abs{position:absolute}
+.sky{position:absolute;inset:0;background:linear-gradient(180deg,#8f7cc9 0%,#b7a9e3 32%,#cfe2f7 72%,#eef6fd 100%)}
+.sky2{position:absolute;inset:0;background:linear-gradient(180deg,#dcefff 0%,#eef6fd 45%,#f3ecff 100%)}
+.purple{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 35%,#8d72c4,#6a4fa3 60%,#4b347f)}
+.cl{position:absolute;height:120px;border-radius:80px;background:#fff;opacity:.8}
+.cl:before,.cl:after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cl:before{width:150px;height:150px;left:50px;top:-75px}.cl:after{width:110px;height:110px;left:170px;top:-50px}
+.ur{font-family:'Noto Nastaliq Urdu',serif;font-weight:700;direction:rtl;line-height:2.15}
+.spk{position:absolute}
+.grain{position:absolute;inset:0;background:url(img/grain.png);opacity:.05;mix-blend-mode:overlay}
+.pill{display:inline-block;border-radius:999px;font-weight:800;white-space:nowrap}
+.card{position:absolute;overflow:hidden;border:8px solid #fff;border-radius:16px;box-shadow:0 30px 60px rgba(60,40,110,.35)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.book{position:absolute;border-radius:6px 18px 18px 6px;overflow:hidden;box-shadow:26px 36px 60px rgba(60,40,110,.45)}
+.book img{width:100%;height:100%;display:block}
+.book:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7%;background:linear-gradient(90deg,rgba(0,0,0,.22),rgba(255,255,255,.28) 50%,rgba(0,0,0,.06));z-index:1}
+.book:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.35) 52%,transparent 62%)}
+.bub{position:absolute;background:#fff;border-radius:30px;padding:6px 30px 0;text-align:center;box-shadow:0 14px 30px rgba(75,52,127,.3);white-space:nowrap}
+.bub:after{content:"";position:absolute;left:50%;bottom:-20px;margin-left:-18px;border:18px solid transparent;border-top-color:#fff;border-bottom:0}
+.bub b{display:block;font:800 50px/1.1 'Baloo 2';color:#4b88c7}.bub span{display:block;font:700 36px/1.9 'Noto Nastaliq Urdu';margin-top:-10px}
+.badge{position:absolute;border-radius:50%;background:#f6c445;color:#4b347f;text-align:center;box-shadow:0 0 0 12px rgba(246,196,69,.3),0 18px 36px rgba(75,52,127,.35)}
+.badge b{display:block;font:800 1em/1 'Baloo 2'}.badge small{display:block;font-weight:800;letter-spacing:4px}
+.cta{position:absolute;background:#7b5fb0;border-radius:40px;text-align:center;white-space:nowrap;box-shadow:0 0 0 8px #f6c445,0 24px 50px rgba(60,40,110,.4)}
+.cta .u{font:700 52px/2.15 'Noto Nastaliq Urdu';color:#fff4cf;direction:rtl}.cta .e{font:800 26px/1 'Baloo 2';letter-spacing:7px;color:#f6c445;margin-top:6px}
+.foot{position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:22px;font:700 28px 'Baloo 2';color:#4b347f}
+.foot img{height:86px}
+.feat{position:absolute;display:flex;align-items:center;gap:22px;background:#fff;border-radius:28px;padding:14px 26px;box-shadow:0 16px 34px rgba(75,52,127,.2)}
+.feat .ic{width:86px;height:86px;border-radius:24px;display:flex;align-items:center;justify-content:center;flex:none}
+.feat .ic svg{width:56px;height:56px}
+.feat b{display:block;font:800 36px/1.05 'Baloo 2';color:#4b347f}
+.feat span{display:block;font:700 30px/1.9 'Noto Nastaliq Urdu';direction:rtl;text-align:left;color:#7b5fb0;margin-top:-6px}
+.tg{position:absolute;font:700 46px/2.1 'Noto Nastaliq Urdu';direction:rtl;color:#4b347f;border-radius:30px;padding:0 30px 8px;white-space:nowrap;box-shadow:0 14px 30px rgba(60,40,110,.28)}
+.crop{position:absolute;overflow:hidden;border-radius:30px;border:8px solid #fff;box-shadow:0 26px 50px rgba(60,40,110,.35);background:#fff}
+.crop img{position:absolute;transform-origin:0 0}
+.opt{position:absolute;width:440px;height:150px;border-radius:30px;background:#fff;display:flex;align-items:center;gap:20px;padding:0 26px;box-shadow:0 16px 34px rgba(75,52,127,.25)}
+.opt i{font-style:normal;width:80px;height:80px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 40px 'Baloo 2';color:#fff;flex:none}
+.opt b{display:block;font:800 34px/1 'Baloo 2'}.opt span{display:block;font:700 30px/1.9 'Noto Nastaliq Urdu';direction:rtl;text-align:left;color:#7b5fb0}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="s4" viewBox="0 0 100 100"><path d="M50 0C55 36 64 45 100 50C64 55 55 64 50 100C45 64 36 55 0 50C36 45 45 36 50 0Z" fill="#f6c445"/></symbol>
+ <symbol id="moon" viewBox="0 0 120 120"><path d="M70 8A54 54 0 1 0 114 84A44 44 0 1 1 70 8Z" fill="#f6c445" stroke="#e6a92a" stroke-width="3"/></symbol>
+ <symbol id="lan" viewBox="0 0 80 170"><line x1="40" y1="0" x2="40" y2="40" stroke="#c9a23a" stroke-width="3"/><path d="M28 40h24l6 14H22z" fill="#f6c445"/><path d="M22 54h36l8 20v52l-8 14H22l-8-14V74z" fill="#7b5fb0"/><path d="M28 74h24v48H28z" fill="#fff4cf"/><ellipse cx="40" cy="104" rx="6" ry="10" fill="#f39a3c"/><path d="M22 140h36l-6 12H28z" fill="#f6c445"/><circle cx="40" cy="160" r="6" fill="#f6c445"/></symbol>
+ <symbol id="i-book" viewBox="0 0 48 48"><path d="M6 10c7-3 13-2 18 2v28c-5-4-11-5-18-2z" fill="#fff"/><path d="M42 10c-7-3-13-2-18 2v28c5-4 11-5 18-2z" fill="#fff4cf"/></symbol>
+ <symbol id="i-hands" viewBox="0 0 48 48"><path d="M22 42 10 30V14l4 2v10l8 6zM26 42l12-12V14l-4 2v10l-8 6z" fill="#fff"/></symbol>
+ <symbol id="i-star" viewBox="0 0 48 48"><path d="M24 4C26 18 30 22 44 24 30 26 26 30 24 44 22 30 18 26 4 24 18 22 22 18 24 4Z" fill="#fff"/></symbol>
+ <symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 42S6 30 6 17a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 13-18 25-18 25z" fill="#fff"/></symbol>
+</defs></svg>
+
+<!-- POST 1: hero -->
+<div class="ab post" id="post1"><div class="sky"></div>
+ <div class="cl" style="left:-60px;top:1180px;width:360px"></div><div class="cl" style="left:760px;top:1220px;width:380px"></div><div class="cl" style="left:420px;top:1260px;width:300px;opacity:.6"></div>
+ <svg class="spk" style="left:60px;top:90px;width:60px;height:60px"><use href="#s4"/></svg><svg class="spk" style="left:960px;top:420px;width:44px;height:44px"><use href="#s4"/></svg><svg class="spk" style="left:500px;top:40px;width:36px;height:36px"><use href="#s4"/></svg>
+ <svg class="abs" style="left:820px;top:60px;width:200px;height:200px"><use href="#moon"/></svg>
+ <svg class="abs" style="left:150px;top:0;width:70px;height:150px"><use href="#lan"/></svg><svg class="abs" style="left:250px;top:0;width:90px;height:200px"><use href="#lan"/></svg>
+ <div class="abs pill" style="left:64px;top:220px;background:#fff4cf;color:#7b5fb0;font-size:30px;letter-spacing:5px;padding:12px 30px">NEW · FOR KIDS</div>
+ <img class="abs" src="img/title.png" style="left:56px;top:300px;width:480px;filter:drop-shadow(0 18px 30px rgba(75,52,127,.35))">
+ <div class="book" style="left:600px;top:300px;width:400px;height:515px;transform:perspective(1400px) rotateY(-14deg) rotate(3deg)"><img src="img/front.jpg"></div>
+ <div class="badge" style="left:880px;top:760px;width:170px;height:170px;font-size:78px;padding-top:24px"><b>30</b><small style="font-size:22px">DAYS</small></div>
+ <img class="abs" src="img/kids.png" style="left:120px;top:830px;width:520px">
+ <div class="abs ur" style="left:600px;right:40px;top:900px;text-align:center;font-size:44px;color:#4b347f">رمضان کے تیس دن<br><span style="color:#7b5fb0">سیکھنا بھی، کھیلنا بھی!</span></div>
+ <div class="abs pill" style="left:620px;top:1120px;background:#7b5fb0;color:#fff4cf;font-size:30px;letter-spacing:4px;padding:16px 34px;box-shadow:0 0 0 6px #f6c445">ORDER NOW</div>
+ <div class="abs" style="left:0;right:0;bottom:34px;text-align:center;font:700 28px 'Baloo 2';color:#4b347f">zamzampublishers.com.pk · WhatsApp 0302 8478552</div>
+ <div class="grain"></div></div>
+
+<!-- POST 2: every day inside -->
+<div class="ab post" id="post2"><div class="sky2"></div>
+ <svg class="spk" style="left:960px;top:70px;width:56px;height:56px"><use href="#s4"/></svg><svg class="spk" style="left:40px;top:560px;width:40px;height:40px"><use href="#s4"/></svg>
+ <div class="abs" style="left:64px;top:60px;font:800 30px 'Baloo 2';letter-spacing:6px;color:#7b5fb0">30 DAYS OF RAMADAN WITH ZAKI & MIMI</div>
+ <div class="abs" style="left:64px;top:100px;font:800 84px/1 'Baloo 2';color:#4b347f">Every day inside:</div>
+ <div class="abs ur" style="left:64px;top:180px;font-size:46px;color:#7b5fb0;direction:rtl;text-align:left">ہر دن، چار خوبصورت سبق</div>
+ <div class="card" style="left:600px;top:330px;width:420px;height:542px;transform:rotate(4deg)"><img src="img/p1.jpg"></div>
+ <div class="feat" style="left:56px;top:350px;width:560px"><div class="ic" style="background:#7b5fb0"><svg><use href="#i-book"/></svg></div><div><b>Islamic Story</b><span>اسلامی کہانی</span></div></div>
+ <div class="feat" style="left:56px;top:520px;width:560px"><div class="ic" style="background:#4b88c7"><svg><use href="#i-hands"/></svg></div><div><b>Dua of the Day</b><span>آسان دعا</span></div></div>
+ <div class="feat" style="left:56px;top:690px;width:560px"><div class="ic" style="background:#e6a92a"><svg><use href="#i-star"/></svg></div><div><b>Trait of the Day</b><span>اچھی عادت</span></div></div>
+ <div class="feat" style="left:56px;top:860px;width:560px"><div class="ic" style="background:#d9789a"><svg><use href="#i-heart"/></svg></div><div><b>Deed of the Day</b><span>نیک عمل</span></div></div>
+ <img class="abs" src="img/kids.png" style="left:640px;top:930px;width:400px">
+ <div class="abs" style="left:0;right:0;bottom:0;height:150px;background:#7b5fb0"></div>
+ <div class="abs" style="left:64px;bottom:44px;font:800 34px 'Baloo 2';color:#fff4cf">+ Activities, Reward-o-Meter &amp; more!</div>
+ <img class="abs" src="img/emblem.svg" style="right:56px;bottom:22px;height:106px">
+ <div class="grain"></div></div>
+
+<!-- POST 3: activities -->
+<div class="ab post" id="post3"><div class="sky"></div>
+ <div class="cl" style="left:-80px;top:1200px;width:420px"></div><div class="cl" style="left:700px;top:1240px;width:420px"></div>
+ <div class="abs ur" style="left:0;right:0;top:40px;text-align:center;font-size:84px;color:#fff;text-shadow:0 6px 24px rgba(75,52,127,.45)">سیکھنا بھی، <span style="color:#fff4cf">کھیلنا بھی!</span></div>
+ <div class="abs" style="left:0;right:0;top:250px;text-align:center;font:800 32px 'Baloo 2';letter-spacing:6px;color:#fff">30 PAGES OF FUN RAMADAN ACTIVITIES</div>
+ <div class="card" style="left:90px;top:360px;width:430px;height:556px;transform:rotate(-7deg)"><img src="img/p2.jpg"></div>
+ <div class="card" style="left:560px;top:380px;width:430px;height:556px;transform:rotate(6deg)"><img src="img/p4.jpg"></div>
+ <div class="tg" style="left:40px;top:320px;background:#ffd6e2;transform:rotate(-6deg)">رنگ بھرنا</div>
+ <div class="tg" style="right:40px;top:330px;background:#d7ecff;transform:rotate(5deg)">ڈرائنگ</div>
+ <div class="tg" style="left:60px;top:930px;background:#fff1b8;transform:rotate(-4deg)">پہیلیاں</div>
+ <div class="tg" style="right:60px;top:950px;background:#e5dbff;transform:rotate(5deg)">بھول بھلیاں</div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:1120px;background:#7b5fb0;color:#fff4cf;font-size:30px;letter-spacing:3px;padding:16px 36px;box-shadow:0 0 0 6px #f6c445">COLOURING · DRAWING · DECODING · MAZES</div>
+ <div class="grain"></div></div>
+
+<!-- POST 4: purpose / gift -->
+<div class="ab post" id="post4"><div class="purple"></div>
+ <svg class="abs" style="left:40px;top:24px;width:110px;height:110px"><use href="#moon"/></svg>
+ <svg class="spk" style="left:930px;top:90px;width:70px;height:70px"><use href="#s4"/></svg><svg class="spk" style="left:300px;top:40px;width:40px;height:40px"><use href="#s4"/></svg>
+ <div class="abs" style="left:0;right:0;top:120px;text-align:center;font:800 34px 'Baloo 2';letter-spacing:8px;color:#f6c445">THE PERFECT RAMADAN GIFT</div>
+ <div class="abs ur" style="left:60px;right:60px;top:190px;text-align:center;font-size:58px;color:#fff;line-height:2.1">تاکہ ہمارے ننھے پھول ایسی زندگی گزاریں<br>جس سے <span style="color:#f6c445">اللہ راضی ہو</span></div>
+ <div class="abs" style="left:110px;right:110px;top:520px;height:330px;border-radius:40px;background:#fff4cf;padding:46px 60px;text-align:center;font:600 34px/1.4 'Baloo 2';color:#4b347f;box-shadow:0 24px 50px rgba(30,15,60,.35)">
+  <div style="position:absolute;left:30px;top:-40px;font:800 160px/1 'Baloo 2';color:#f6c445">“</div>
+  A fun-filled, one-of-a-kind learning experience, encouraging our young buds to live and lead an exemplary life, pleasing <b style="color:#7b5fb0">ALLAH in every step towards Jannah!</b></div>
+ <img class="abs" src="img/kids.png" style="left:60px;top:880px;width:520px">
+ <div class="book" style="left:640px;top:870px;width:300px;height:386px;transform:perspective(1400px) rotateY(-14deg) rotate(4deg)"><img src="img/front.jpg"></div>
+ <div class="abs" style="left:0;right:0;bottom:22px;text-align:center;font:700 26px 'Baloo 2';color:#e5dbff">zamzampublishers.com.pk · WhatsApp 0302 8478552</div>
+ <div class="grain"></div></div>
+
+<!-- STORY 1: meet Zaki & Mimi -->
+<div class="ab story" id="story1"><div class="sky"></div>
+ <div class="cl" style="left:-60px;top:1700px;width:420px"></div><div class="cl" style="left:700px;top:1740px;width:440px"></div><div class="cl" style="left:340px;top:1800px;width:380px"></div>
+ <svg class="abs" style="left:840px;top:60px;width:170px;height:170px"><use href="#moon"/></svg>
+ <svg class="abs" style="left:100px;top:0;width:90px;height:220px"><use href="#lan"/></svg><svg class="abs" style="left:230px;top:0;width:70px;height:160px"><use href="#lan"/></svg>
+ <svg class="spk" style="left:80px;top:620px;width:56px;height:56px"><use href="#s4"/></svg><svg class="spk" style="left:950px;top:640px;width:44px;height:44px"><use href="#s4"/></svg>
+ <div class="abs" style="left:0;right:0;top:300px;text-align:center;font:800 40px 'Baloo 2';letter-spacing:8px;color:#fff">SAY SALAAM TO…</div>
+ <div class="abs" style="left:0;right:0;top:360px;text-align:center;font:800 150px/1 'Baloo 2';color:#fff4cf;text-shadow:0 10px 30px rgba(75,52,127,.4)">Zaki <span style="color:#f6c445">&amp;</span> Mimi!</div>
+ <div class="abs ur" style="left:0;right:0;top:520px;text-align:center;font-size:56px;color:#4b347f">زکی اور میمی سے ملیے!</div>
+ <div class="bub" style="left:170px;top:850px"><b>Zaki</b><span>زکی</span></div>
+ <div class="bub" style="left:540px;top:830px"><b style="color:#9b6fc6">Mimi</b><span>میمی</span></div>
+ <img class="abs" src="img/kids.png" style="left:110px;top:1010px;width:860px">
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:1680px;background:#7b5fb0;color:#fff4cf;font-size:32px;letter-spacing:4px;padding:18px 40px;box-shadow:0 0 0 6px #f6c445">YOUR KIDS' RAMADAN BUDDIES</div>
+ <div class="grain"></div></div>
+
+<!-- STORY 2: peek inside Day 1 -->
+<div class="ab story" id="story2"><div class="sky2"></div>
+ <div class="abs pill" style="left:50%;transform:translateX(-50%);top:250px;background:#7b5fb0;color:#fff4cf;font-size:34px;letter-spacing:5px;padding:16px 40px">A PEEK INSIDE · DAY 1</div>
+ <div class="crop" style="left:80px;top:360px;width:920px;height:470px"><img src="img/p1.jpg" style="left:0;top:0;width:1400px;transform:translate(-152px,-120px) scale(0.8)"></div>
+ <div class="crop" style="left:80px;top:870px;width:520px;height:560px;transform:rotate(-3deg)"><img src="img/p1.jpg" style="left:0;top:0;width:1400px;transform:translate(-210px,-1338px) scale(1.12)"></div>
+ <div class="crop" style="left:620px;top:930px;width:380px;height:170px;transform:rotate(3deg)"><img src="img/p1.jpg" style="left:0;top:0;width:1400px;transform:translate(-632px,-1069px) scale(0.86)"></div>
+ <div class="crop" style="left:620px;top:1140px;width:380px;height:170px;transform:rotate(3deg)"><img src="img/p1.jpg" style="left:0;top:0;width:1400px;transform:translate(-632px,-1214px) scale(0.86)"></div>
+ <div class="abs ur" style="left:0;right:0;top:1460px;text-align:center;font-size:52px;color:#4b347f">کہانی · دعا · اچھی عادت · نیک عمل</div>
+ <div class="abs" style="left:0;right:0;top:1600px;text-align:center;font:800 34px 'Baloo 2';letter-spacing:4px;color:#7b5fb0">30 DAYS · 30 LESSONS</div>
+ <div class="grain"></div></div>
+
+<!-- STORY 3: poll -->
+<div class="ab story" id="story3"><div class="sky"></div>
+ <div class="cl" style="left:-60px;top:1740px;width:420px"></div><div class="cl" style="left:700px;top:1760px;width:440px"></div>
+ <svg class="spk" style="left:90px;top:300px;width:56px;height:56px"><use href="#s4"/></svg><svg class="spk" style="left:930px;top:330px;width:44px;height:44px"><use href="#s4"/></svg>
+ <div class="abs ur" style="left:40px;right:40px;top:260px;text-align:center;font-size:70px;color:#fff;text-shadow:0 6px 24px rgba(75,52,127,.45)">آپ کے بچے کو کیا پسند ہے؟</div>
+ <div class="abs" style="left:0;right:0;top:480px;text-align:center;font:800 44px 'Baloo 2';color:#fff4cf">Which activity will your kid love most?</div>
+ <div class="opt" style="left:80px;top:620px"><i style="background:#d9789a">A</i><div><b>Colouring</b><span>رنگ بھرنا</span></div></div>
+ <div class="opt" style="left:560px;top:620px"><i style="background:#4b88c7">B</i><div><b>Drawing</b><span>ڈرائنگ</span></div></div>
+ <div class="opt" style="left:80px;top:810px"><i style="background:#e6a92a">C</i><div><b>Puzzles</b><span>پہیلیاں</span></div></div>
+ <div class="opt" style="left:560px;top:810px"><i style="background:#7b5fb0">D</i><div><b>Mazes</b><span>بھول بھلیاں</span></div></div>
+ <div class="abs" style="left:0;right:0;top:1010px;text-align:center;font:700 30px 'Baloo 2';color:#4b347f">Reply with A, B, C or D 👇</div>
+ <div class="card" style="left:300px;top:1250px;width:480px;height:330px;transform:rotate(-3deg)"><img src="img/p4.jpg" style="object-position:50% 30%"></div>
+ <div class="abs" style="left:0;right:0;top:1640px;text-align:center;font:800 30px 'Baloo 2';letter-spacing:4px;color:#7b5fb0">ALL INSIDE · 30 DAYS OF RAMADAN WITH ZAKI &amp; MIMI</div>
+ <div class="grain"></div></div>
+
+<!-- STORY 4: order now -->
+<div class="ab story" id="story4"><div class="purple"></div>
+ <svg class="abs" style="left:780px;top:240px;width:200px;height:200px"><use href="#moon"/></svg>
+ <svg class="abs" style="left:100px;top:0;width:90px;height:220px"><use href="#lan"/></svg>
+ <svg class="spk" style="left:220px;top:330px;width:50px;height:50px"><use href="#s4"/></svg><svg class="spk" style="left:930px;top:900px;width:44px;height:44px"><use href="#s4"/></svg><svg class="spk" style="left:70px;top:1000px;width:40px;height:40px"><use href="#s4"/></svg>
+ <div class="abs" style="left:0;right:0;top:300px;text-align:center;font:800 40px 'Baloo 2';letter-spacing:8px;color:#f6c445">NOW AVAILABLE</div>
+ <div class="book" style="left:270px;top:400px;width:540px;height:695px;transform:perspective(1600px) rotateY(-12deg) rotate(2deg)"><img src="img/front.jpg"></div>
+ <div class="badge" style="left:760px;top:960px;width:200px;height:200px;font-size:92px;padding-top:26px"><b>30</b><small style="font-size:26px">DAYS</small></div>
+ <div class="cta" style="left:50%;transform:translateX(-50%);top:1200px;padding:0 60px 20px"><div class="u">آج ہی آرڈر کریں!</div><div class="e">ORDER NOW</div></div>
+ <div class="abs" style="left:0;right:0;top:1440px;text-align:center;font:800 40px 'Baloo 2';color:#fff">WhatsApp 0302 8478552</div>
+ <div class="abs" style="left:0;right:0;top:1500px;text-align:center;font:700 34px 'Baloo 2';color:#e5dbff">zamzampublishers.com.pk</div>
+ <div class="grain"></div></div>
+</body></html>
