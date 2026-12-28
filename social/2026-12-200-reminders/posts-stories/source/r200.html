@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800;900&family=Cinzel:wght@600;700;800&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{margin:0;background:#777;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.ab{position:relative;overflow:hidden;font-family:'Inter',sans-serif;color:#f7f2e7;background:#2b2d3c}
+.post{width:1080px;height:1350px}.story{width:1080px;height:1920px}
+.a{position:absolute}
+.bg{position:absolute;inset:0;background:radial-gradient(110% 80% at 50% 40%,#3a3d53 0%,#2b2d3c 55%,#1b1c27 100%)}
+.str{position:absolute;inset:-400px;background:repeating-linear-gradient(-35deg,rgba(245,165,27,.07) 0 30px,transparent 30px 140px)}
+.cream{position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#fbf8f0,#f3ecdc 70%,#e8dec6)}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(245,165,27,.28),transparent)}
+.grain{position:absolute;inset:0;background:url(img/grain.png);opacity:.06;mix-blend-mode:overlay}
+.vig{position:absolute;inset:0;background:radial-gradient(95% 75% at 50% 50%,transparent 60%,rgba(8,8,16,.5))}
+.sc{font-family:'Saira Condensed';font-weight:900;line-height:1;letter-spacing:3px}
+.cz{font-family:'Cinzel',serif;font-weight:800}
+.or{color:#f5a51b}.mu{color:#c9c6d6}.nv{color:#2b2d3c}
+.c{left:0;right:0;text-align:center}
+.pill{display:inline-block;background:#f5a51b;color:#2b2d3c;font:900 44px/1 'Saira Condensed';letter-spacing:3px;padding:16px 44px 14px;border-radius:60px}
+.opill{display:inline-block;border:3px solid #f5a51b;color:#f5a51b;font:800 26px/1 'Inter';letter-spacing:4px;padding:12px 28px;border-radius:40px}
+.mock{filter:drop-shadow(0 34px 40px rgba(0,0,0,.5))}
+.shd{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent)}
+.foot{position:absolute;left:0;right:0;bottom:0;height:110px;background:#f5a51b;color:#2b2d3c;display:flex;align-items:center;justify-content:center;gap:38px;font:800 30px 'Inter'}
+.foot svg{width:40px;height:40px;vertical-align:-10px;margin-right:8px}
+.foot i{width:8px;height:8px;border-radius:50%;background:#2b2d3c;opacity:.5}
+.brand{font:800 26px 'Cinzel';letter-spacing:6px;color:#c9c6d6}
+.spk{position:absolute;width:40px;height:40px}
+.page{position:absolute;background:#fff;border:8px solid #fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.page img{width:100%;height:100%;object-fit:cover;display:block}
+.tile{border-radius:26px;border:3px solid rgba(247,242,231,.22);background:rgba(255,255,255,.05);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.tile svg{width:96px;height:96px;color:#f5a51b}.tile b{font:900 31px/1 'Saira Condensed';letter-spacing:1px;white-space:nowrap}
+.tile.on{background:#f5a51b;border-color:#f5a51b;color:#2b2d3c}.tile.on svg{color:#2b2d3c}
+.step{display:flex;align-items:center;gap:30px;padding:26px 34px;border-radius:28px;background:rgba(255,255,255,.06);border:3px solid rgba(247,242,231,.2)}
+.step i{flex:none;width:96px;height:96px;border-radius:50%;background:#f5a51b;color:#2b2d3c;font:900 56px/96px 'Saira Condensed';text-align:center;font-style:normal}
+.step b{display:block;font:900 66px/1 'Saira Condensed';letter-spacing:3px}.step small{display:block;margin-top:8px;font:700 24px/1.25 'Inter';letter-spacing:1.5px;color:#c9c6d6}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="spk" viewBox="0 0 100 100"><path d="M50 0C55 36 64 45 100 50C64 55 55 64 50 100C45 64 36 55 0 50C36 45 45 36 50 0Z" fill="#f5a51b"/></symbol>
+ <symbol id="i0" viewBox="0 0 100 100"><path d="M62 14A38 38 0 1 0 86 70A30 30 0 1 1 62 14Z" fill="currentColor"/></symbol>
+ <symbol id="i1" viewBox="0 0 100 100"><rect x="10" y="30" width="80" height="56" rx="8" fill="currentColor"/><path d="M36 30v-8a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v8" fill="none" stroke="currentColor" stroke-width="7"/><rect x="10" y="52" width="80" height="6" fill="#2b2d3c" opacity=".35"/></symbol>
+ <symbol id="i2" viewBox="0 0 100 100"><rect x="28" y="8" width="44" height="84" rx="9" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="50" cy="80" r="4.5" fill="currentColor"/><path d="M42 18h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+ <symbol id="i3" viewBox="0 0 100 100"><circle cx="34" cy="32" r="13" fill="currentColor"/><circle cx="68" cy="32" r="13" fill="currentColor"/><path d="M8 86c0-18 11-30 26-30s26 12 26 30zM42 86c0-18 11-30 26-30s26 12 26 30z" fill="currentColor"/></symbol>
+ <symbol id="i4" viewBox="0 0 100 100"><circle cx="50" cy="34" r="17" fill="currentColor"/><path d="M18 92c0-20 14-34 32-34s32 14 32 34z" fill="currentColor"/><path d="M82 8l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></symbol>
+ <symbol id="i5" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="8"/><path d="M60 34c-3-4-7-5-11-5-7 0-11 4-11 9 0 12 24 7 24 20 0 5-5 9-12 9-5 0-9-2-12-6M50 22v8M50 70v8" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></symbol>
+ <symbol id="i6" viewBox="0 0 100 100"><path d="M50 10L6 48h12v42h24V66h16v24h24V48h12z" fill="currentColor"/></symbol>
+ <symbol id="i7" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="7"/><path d="M50 30l17 12-6 20H39l-6-20z" fill="currentColor"/><path d="M50 12v18M67 42l17-6M61 62l11 16M39 62l-11 16M33 42l-17-6" stroke="currentColor" stroke-width="5"/></symbol>
+ <symbol id="wa" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z" fill="#25d366"/><path d="M11.5 9.5c-.3-.6-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.4-1.2c-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7z" fill="#fff"/></symbol>
+</defs></svg>
+<div class="reel">
+<div id="post1" class="ab post"><div class="bg"></div><div class="str"></div><div class="glow" style="left:380px;top:300px;width:900px;height:900px"></div>
+<div class="a" style="left:70px;top:90px"><div class="opill">FOR PARENTS &amp; TEACHERS</div></div>
+<div class="a sc" style="left:70px;top:190px;font-size:96px">WORRIED</div>
+<div class="a sc mu" style="left:70px;top:296px;font-size:52px">ABOUT YOUR TEEN'S</div>
+<div class="a sc or" style="left:62px;top:372px;font-size:200px;text-shadow:0 0 60px rgba(245,165,27,.35)">IMAN?</div>
+<div class="a" style="left:74px;top:640px;width:430px;font:600 34px/1.45 'Inter'">Give them <b class="or">200 short reminders</b> to stay steadfast on Islam.</div>
+<div class="a" style="left:74px;top:880px"><div class="pill">ORDER NOW</div></div>
+<div class="shd" style="left:620px;top:1080px;width:430px;height:70px"></div>
+<img class="a mock" src="img/mock.png" style="left:615px;top:360px;width:430px;transform:rotate(4deg)">
+<svg class="spk" style="left:980px;top:120px;width:46px;height:46px;opacity:0.9"><use href="#spk"/></svg><svg class="spk" style="left:500px;top:560px;width:26px;height:26px;opacity:0.6"><use href="#spk"/></svg><svg class="spk" style="left:990px;top:1000px;width:30px;height:30px;opacity:0.7"><use href="#spk"/></svg><div class="foot"><span><svg><use href="#wa"/></svg>0302 8478552</span><i></i><span>zamzampublishers.com.pk</span></div><div class="vig"></div><div class="grain"></div></div><div id="post2" class="ab post"><div class="cream"></div>
+<div class="a c sc nv" style="top:80px;font-size:44px;letter-spacing:8px;color:#b37612">A PEEK INSIDE</div>
+<div class="a c cz nv" style="top:140px;font-size:70px">One Reminder.<br><span style="color:#e08e0b">Real Change.</span></div>
+<div class="page" style="left:90px;top:400px;width:440px;height:616px;transform:rotate(-7deg)"><img src="img/p97.jpg"></div>
+<div class="page" style="left:550px;top:380px;width:440px;height:616px;transform:rotate(6deg)"><img src="img/p98.jpg"></div>
+<div class="a" style="left:420px;top:900px;width:240px;height:240px;border-radius:50%;background:#2b2d3c;color:#f5a51b;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,.35);border:8px solid #f5a51b"><div class="sc" style="font-size:110px;margin-top:28px">200</div><div class="sc" style="font-size:34px;color:#f7f2e7">REMINDERS</div></div>
+<div class="a c" style="top:1170px;font:600 30px 'Inter';color:#4a4c5c">Short, powerful, and made to discuss with teens.</div>
+<div class="foot"><span><svg><use href="#wa"/></svg>0302 8478552</span><i></i><span>zamzampublishers.com.pk</span></div><div class="grain"></div></div><div id="post3" class="ab post"><div class="bg"></div><div class="str"></div>
+<div class="a c sc or" style="top:80px;font-size:50px;letter-spacing:8px">200 REMINDERS ON</div>
+<div class="a c cz" style="top:150px;font-size:62px">Everything a Teen Faces</div>
+<div class="a" style="left:70px;top:270px;width:940px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:22px"><div class="tile on" style="height:215px"><svg><use href="#i0"/></svg><b>WORSHIP</b></div><div class="tile" style="height:215px"><svg><use href="#i1"/></svg><b>CAREER</b></div><div class="tile" style="height:215px"><svg><use href="#i2"/></svg><b>TECHNOLOGY</b></div><div class="tile" style="height:215px"><svg><use href="#i3"/></svg><b>RELATIONSHIPS</b></div><div class="tile" style="height:215px"><svg><use href="#i4"/></svg><b>PERSONALITY</b></div><div class="tile" style="height:215px"><svg><use href="#i5"/></svg><b>MONEY MATTERS</b></div><div class="tile" style="height:215px"><svg><use href="#i6"/></svg><b>FAMILY</b></div><div class="tile" style="height:215px"><svg><use href="#i7"/></svg><b>SPORTS</b></div></div>
+<div class="a c" style="top:780px;font:600 32px/1.5 'Inter';color:#c9c6d6">From Salah and screens to friends, money<br>and the playground: guidance for every part of life.</div>
+<div class="a c" style="top:930px"><div class="pill">200 REMINDERS FOR MUSLIM TEENAGERS</div></div>
+<div class="a c brand" style="top:1060px">BY HAFSA AHSAN</div>
+<svg class="spk" style="left:80px;top:1120px;width:34px;height:34px;opacity:0.7"><use href="#spk"/></svg><svg class="spk" style="left:960px;top:1080px;width:40px;height:40px;opacity:0.8"><use href="#spk"/></svg><div class="foot"><span><svg><use href="#wa"/></svg>0302 8478552</span><i></i><span>zamzampublishers.com.pk</span></div><div class="vig"></div><div class="grain"></div></div><div id="post4" class="ab post"><div class="bg"></div><div class="str"></div><div class="glow" style="left:-250px;top:300px;width:900px;height:900px"></div>
+<div class="a sc or" style="left:560px;top:90px;font-size:50px;letter-spacing:6px">HOW TO USE IT</div>
+<div class="a cz" style="left:560px;top:150px;font-size:58px;line-height:1.1">One a Day.</div>
+<div class="a" style="left:560px;top:260px;width:450px;display:flex;flex-direction:column;gap:22px">
+<div class="step"><i>1</i><div><b>DISCUSS</b><small>Read one reminder together</small></div></div>
+<div class="step"><i>2</i><div><b>ASK</b><small>What does it mean to you?</small></div></div>
+<div class="step"><i>3</i><div><b>ACT</b><small>Turn it into real action</small></div></div></div>
+<div class="shd" style="left:60px;top:1100px;width:460px;height:70px"></div>
+<img class="a mock" src="img/mock.png" style="left:50px;top:330px;width:470px;transform:rotate(-4deg)">
+<div class="a" style="left:560px;top:870px;width:450px;font:600 30px/1.45 'Inter';color:#c9c6d6">Perfect for home, classrooms and youth halaqahs.</div>
+<div class="a" style="left:560px;top:1010px"><div class="pill">ORDER NOW</div></div>
+<div class="foot"><span><svg><use href="#wa"/></svg>0302 8478552</span><i></i><span>zamzampublishers.com.pk</span></div><div class="vig"></div><div class="grain"></div></div><div id="story1" class="ab story"><div class="bg"></div><div class="str"></div><div class="glow" style="left:90px;top:900px;width:900px;height:900px"></div>
+<div class="a c" style="top:170px"><div class="opill">QUICK QUESTION</div></div>
+<div class="a c sc" style="top:290px;font-size:120px">IS YOUR TEEN'S</div>
+<div class="a c sc or" style="top:410px;font-size:300px;text-shadow:0 0 70px rgba(245,165,27,.4)">IMAN</div>
+<div class="a c sc" style="top:720px;font-size:120px">STRONG?</div>
+<div class="a" style="left:120px;top:920px;width:840px;display:flex;gap:30px">
+<div style="flex:1;padding:34px 0;border-radius:30px;background:#f7f2e7;color:#2b2d3c;text-align:center;font:900 58px 'Saira Condensed';letter-spacing:3px">YES, ALHAMDULILLAH</div></div>
+<div class="a" style="left:120px;top:1080px;width:840px;padding:34px 0;border-radius:30px;border:4px solid #f5a51b;color:#f5a51b;text-align:center;font:900 58px 'Saira Condensed';letter-spacing:3px">I WANT TO HELP THEM</div>
+<div class="a c" style="top:1300px;font:600 40px/1.5 'Inter';color:#c9c6d6">200 short reminders can help.<br><b style="color:#f7f2e7">Tap to see the book →</b></div>
+<div class="a c brand" style="top:1760px">ZAM ZAM PUBLISHERS</div>
+<svg class="spk" style="left:110px;top:240px;width:50px;height:50px;opacity:0.9"><use href="#spk"/></svg><svg class="spk" style="left:920px;top:640px;width:36px;height:36px;opacity:0.7"><use href="#spk"/></svg><svg class="spk" style="left:150px;top:1500px;width:30px;height:30px;opacity:0.6"><use href="#spk"/></svg><svg class="spk" style="left:900px;top:1560px;width:44px;height:44px;opacity:0.8"><use href="#spk"/></svg><div class="vig"></div><div class="grain"></div></div><div id="story2" class="ab story"><div class="cream"></div>
+<div class="a c sc" style="top:170px;font-size:56px;letter-spacing:10px;color:#b37612">TODAY'S REMINDER</div>
+<div class="a c cz nv" style="top:250px;font-size:44px">Share it with your teen</div>
+<div class="page" style="left:150px;top:400px;width:780px;height:1092px;transform:rotate(-2deg)"><img src="img/p98.jpg"></div>
+<div class="a" style="left:780px;top:330px;width:200px;height:200px;border-radius:50%;background:#2b2d3c;color:#f5a51b;text-align:center;border:7px solid #f5a51b;transform:rotate(10deg);box-shadow:0 16px 30px rgba(0,0,0,.3)"><div class="sc" style="font-size:40px;color:#f7f2e7;margin-top:42px">1 OF</div><div class="sc" style="font-size:90px">200</div></div>
+<div class="a c" style="top:1570px;font:600 38px/1.5 'Inter';color:#4a4c5c">Ask them: <b style="color:#2b2d3c">what does it mean to you?</b></div>
+<div class="a c" style="top:1700px"><div class="pill" style="background:#2b2d3c;color:#f5a51b">200 REMINDERS FOR MUSLIM TEENAGERS</div></div>
+<div class="grain"></div></div><div id="story3" class="ab story"><div class="bg"></div><div class="str"></div>
+<div class="a c cz mu" style="top:200px;font-size:54px;letter-spacing:10px">MADE FOR</div>
+<div class="a c sc or" style="top:300px;font-size:230px">PARENTS</div>
+<div class="a c" style="top:540px;font:600 38px 'Inter';color:#c9c6d6">who want to talk about faith at home</div>
+<div class="a c sc" style="top:680px;font-size:230px">TEACHERS</div>
+<div class="a c" style="top:920px;font:600 38px 'Inter';color:#c9c6d6">for classrooms &amp; youth halaqahs</div>
+<div class="a c sc or" style="top:1060px;font-size:230px">TEENS</div>
+<div class="a c" style="top:1300px;font:600 38px 'Inter';color:#c9c6d6">who want to stay steadfast on Islam</div>
+<div class="a c" style="top:1480px"><div class="pill" style="font-size:52px">GET YOUR COPY</div></div>
+<div class="a c brand" style="top:1760px">ZAM ZAM PUBLISHERS</div>
+<svg class="spk" style="left:120px;top:240px;width:44px;height:44px;opacity:0.8"><use href="#spk"/></svg><svg class="spk" style="left:920px;top:260px;width:34px;height:34px;opacity:0.7"><use href="#spk"/></svg><svg class="spk" style="left:110px;top:1560px;width:36px;height:36px;opacity:0.7"><use href="#spk"/></svg><svg class="spk" style="left:930px;top:1600px;width:48px;height:48px;opacity:0.9"><use href="#spk"/></svg><div class="vig"></div><div class="grain"></div></div><div id="story4" class="ab story"><div class="bg"></div><div class="str"></div><div class="glow" style="left:90px;top:300px;width:900px;height:900px"></div>
+<div class="a c sc mu" style="top:150px;font-size:54px;letter-spacing:6px">HELP THEM STAY</div>
+<div class="a c sc or" style="top:220px;font-size:170px">STEADFAST</div>
+<div class="shd" style="left:270px;top:1270px;width:600px;height:90px"></div>
+<img class="a mock" src="img/mock.png" style="left:290px;top:440px;width:540px">
+<div class="a c" style="top:1390px"><div class="pill" style="font-size:66px;padding:22px 70px 20px">ORDER NOW</div></div>
+<div class="a c" style="top:1540px"><span style="display:inline-flex;align-items:center;gap:16px;font:800 52px 'Inter';background:rgba(0,0,0,.3);border-radius:60px;padding:16px 40px"><svg style="width:60px;height:60px"><use href="#wa"/></svg>0302 8478552</span></div>
+<div class="a c or" style="top:1665px;font:700 38px 'Inter'">zamzampublishers.com.pk</div>
+<div class="a c brand" style="top:1770px">ZAM ZAM PUBLISHERS · URDU BAZAAR, KARACHI</div>
+<svg class="spk" style="left:130px;top:520px;width:44px;height:44px;opacity:0.8"><use href="#spk"/></svg><svg class="spk" style="left:900px;top:600px;width:36px;height:36px;opacity:0.7"><use href="#spk"/></svg><svg class="spk" style="left:160px;top:1150px;width:30px;height:30px;opacity:0.6"><use href="#spk"/></svg><svg class="spk" style="left:890px;top:1100px;width:46px;height:46px;opacity:0.9"><use href="#spk"/></svg><div class="vig"></div><div class="grain"></div></div></body></html>
