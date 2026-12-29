@@ -11,3 +11,7 @@ Don't just read the Holy Quran… understand it! Presenting — Quraan Made Easy
 
 ## Rebuild
 `source/` is the Urdu reel's source with English text in `body.html`, English type overrides at the end of `reel.css` and a new `timeline.json`. Build and render it the same way as `../promo-reel/` (see that README for the video clip list).
+
+## Salawat background version
+
+`quraan-made-easy-promo-english-salawat-720p.mp4` has the same video and voice-over. The "Ya Allah" background is replaced with the Salawat track ("Allahumma Salli Ala Muhammad wa Ali Muhammad"), mixed at the same low level (about -30 LUFS) under the voice and rising for the outro from 52.5 s.
