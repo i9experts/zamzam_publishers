@@ -1,0 +1,161 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Amiri:wght@700&family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#777;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.ab{position:relative;overflow:hidden;font-family:'Baloo 2',sans-serif;color:#fff}
+.post{width:1080px;height:1350px}.story{width:1080px;height:1920px}
+.a{position:absolute}.c{left:0;right:0;text-align:center}
+.night{position:absolute;inset:0;background:linear-gradient(180deg,#0b1a30 0%,#15304a 55%,#0a1626 100%)}
+.day{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 40%,#d6f1f8,#93d3e4 60%,#63b4cb)}
+.green{position:absolute;inset:0;background:linear-gradient(180deg,#c6eb9c,#86cc6e)}
+.rays{position:absolute;border-radius:50%;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.22) 0 7deg,transparent 7deg 18deg)}
+.grain{position:absolute;inset:0;background:url(img/grain.png);opacity:.05;mix-blend-mode:overlay}
+.scn{position:absolute;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,transparent,#000 25%);filter:brightness(.42) saturate(.85) hue-rotate(-12deg)}
+.moon{position:absolute;border-radius:50%;background:radial-gradient(circle at 40% 40%,#fffbe6,#f3e6b3 60%,#d9c98a);box-shadow:0 0 90px 35px rgba(255,240,180,.3)}
+.ol{color:#fff;text-shadow:5px 5px 0 #1e7a3a,-5px 5px 0 #1e7a3a,5px -5px 0 #1e7a3a,-5px -5px 0 #1e7a3a,0 7px 0 #1e7a3a,7px 0 0 #1e7a3a,-7px 0 0 #1e7a3a,0 -7px 0 #1e7a3a,0 18px 22px rgba(0,0,0,.3)}
+.y{color:#ffd54f}.r{color:#ff5a4a}
+.mock{filter:drop-shadow(0 30px 34px rgba(0,0,0,.4))}
+.btn{display:inline-block;background:linear-gradient(180deg,#ffe27a,#ffc51f);color:#1b4d2c;font:800 54px/1 'Baloo 2';padding:24px 60px 14px;border-radius:70px;box-shadow:0 10px 0 #c48d00;white-space:nowrap}
+.wa{display:inline-flex;align-items:center;gap:14px;font:800 44px/1 'Inter';color:#fff;background:#1b4d2c;border-radius:50px;padding:16px 34px}
+.wa svg{width:50px;height:50px}
+.foot{position:absolute;left:0;right:0;bottom:0;height:96px;background:#1b4d2c;display:flex;align-items:center;justify-content:center;gap:26px;font:700 30px/1 'Inter';color:#e4f0ec}
+.foot img{width:60px;height:60px}.foot b{color:#ffd54f}
+.pill{display:inline-block;background:#fff;color:#1b4d2c;font:800 44px/1 'Baloo 2';padding:20px 40px 12px;border-radius:60px;box-shadow:0 10px 24px rgba(0,0,0,.18);white-space:nowrap}
+.pill b{color:#e0861a}
+.card{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.card img{display:block;width:100%}
+.opt{position:absolute;left:110px;right:110px;height:150px;border-radius:80px;background:rgba(255,255,255,.1);border:4px solid rgba(255,255,255,.35);display:flex;align-items:center;gap:30px;padding:0 40px;font:800 60px/1 'Baloo 2'}
+.opt i{font-style:normal;width:92px;height:92px;border-radius:50%;background:#ffd54f;color:#10233a;display:flex;align-items:center;justify-content:center;font-size:56px;padding-top:8px}
+.spk{position:absolute;color:#ffe27a}
+.tick{display:flex;align-items:center;gap:20px;white-space:nowrap;font:700 38px/1.2 'Baloo 2';color:#12384a;margin:20px 0}
+.tick i{flex:none;width:58px;height:58px;border-radius:50%;background:#1e7a3a;color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:38px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="sp" viewBox="0 0 100 100"><path d="M50 0C55 36 64 45 100 50C64 55 55 64 50 100C45 64 36 55 0 50C36 45 45 36 50 0Z" fill="currentColor"/></symbol>
+<symbol id="wa" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z" fill="#25d366"/><path d="M11.5 9.5c-.3-.6-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.4-1.2c-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7z" fill="#fff"/></symbol>
+</defs></svg>
+
+<!-- POST 1: hook -->
+<div class="ab post" id="post1">
+ <div class="night"></div>
+ <img class="scn" src="img/scene.jpg" style="left:-300px;top:200px;width:1700px;height:1300px">
+ <div class="moon" style="left:800px;top:90px;width:170px;height:170px"></div>
+ <div class="a c" style="top:90px;font:800 56px/1 'Baloo 2';color:#cfe3f0;letter-spacing:3px">A LONELY ROAD…</div>
+ <div class="a" style="left:70px;top:190px;font:800 150px/.92 'Baloo 2'">AN ARMED<br><span class="r" style="text-shadow:0 0 40px rgba(255,60,40,.5)">THIEF.</span></div>
+ <div class="a" style="left:74px;top:500px;font:800 78px/1.05 'Baloo 2'">What would<br><span class="y">YOU</span> do?</div>
+ <img class="a" src="img/spear.png" style="left:860px;top:330px;width:190px;transform:rotate(-6deg);-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);filter:drop-shadow(0 0 30px rgba(255,80,60,.45))">
+ <img class="a mock" src="img/mock.png" style="left:620px;top:640px;width:370px;transform:rotate(4deg)">
+ <div class="a" style="left:74px;top:760px;width:540px;font:700 44px/1.35 'Baloo 2';color:#d9ecf5">A true story of a Sahabi who turned to <span class="y">Allah</span>… and help came from the heavens.</div>
+ <div class="a" style="left:74px;top:1080px"><span class="btn" style="font-size:46px">Read Facing the Spear</span></div>
+ <div class="foot"><img src="img/emblem.png">Zam Zam Publishers <b>·</b> WhatsApp 0302 8478552</div>
+ <div class="grain"></div>
+</div>
+
+<!-- POST 2: the du'a -->
+<div class="ab post" id="post2">
+ <div class="night" style="background:radial-gradient(100% 70% at 50% 35%,#2c5a6e,#0c1d30)"></div>
+ <svg class="spk" style="left:120px;top:110px;width:40px;height:40px"><use href="#sp"/></svg>
+ <svg class="spk" style="left:920px;top:190px;width:30px;height:30px"><use href="#sp"/></svg>
+ <svg class="spk" style="left:960px;top:620px;width:24px;height:24px;opacity:.7"><use href="#sp"/></svg>
+ <div class="a c" style="top:90px;font:800 44px/1 'Baloo 2';letter-spacing:4px;color:#ffd54f">THE DU'A THAT BROUGHT</div>
+ <div class="a c" style="top:150px;font:800 96px/1 'Baloo 2'">help from the heavens</div>
+ <div class="card" style="left:70px;top:310px;width:940px;box-shadow:0 0 0 8px rgba(255,213,79,.55),0 30px 60px rgba(0,0,0,.45)"><img src="img/dua.jpg"></div>
+ <div class="a c" style="top:600px;font:700 120px/1.3 'Amiri';color:#ffd54f;direction:rtl">يَا مُغِيثُ أَغِثْنِي</div>
+ <div class="a c" style="top:790px;font:800 100px/1 'Baloo 2'">"O Helper, help me!"</div>
+ <div class="a c" style="top:920px;font:600 42px/1.4 'Baloo 2';color:#cfe3f0;padding:0 110px">Sayyiduna Abu Mi'laq <span dir="rtl" style="unicode-bidi:isolate;font-family:Amiri;white-space:nowrap">رضي الله عنه</span> made this du'a three times in his sajdah… and Allah answered.</div>
+ <div class="a c" style="top:1110px;font:700 40px/1 'Baloo 2';color:#ffd54f">Read the full story in <b style="color:#fff">Facing the Spear</b></div>
+ <div class="foot"><img src="img/emblem.png">Zam Zam Publishers <b>·</b> zamzampublishers.com.pk</div>
+ <div class="grain"></div>
+</div>
+
+<!-- POST 3: peek inside -->
+<div class="ab post" id="post3">
+ <div class="green"></div>
+ <div class="rays" style="left:-260px;top:-300px;width:1600px;height:1600px;opacity:.6"></div>
+ <div class="a c ol" style="top:70px;font:800 110px/1 'Baloo 2'">A PEEK INSIDE</div>
+ <div class="a c" style="top:210px;font:700 46px/1 'Baloo 2';color:#1b4d2c">Colourful pages kids love to read</div>
+ <div class="card" style="left:70px;top:340px;width:400px;transform:rotate(-9deg)"><img src="img/a1.jpg"></div>
+ <div class="card" style="left:610px;top:340px;width:400px;transform:rotate(9deg)"><img src="img/a3.jpg"></div>
+ <div class="card" style="left:320px;top:310px;width:440px;z-index:2"><img src="img/a2.jpg"></div>
+ <div class="a c" style="top:980px;z-index:3;display:flex;justify-content:center;gap:20px"><span class="pill" style="font-size:38px">📖 True story</span><span class="pill" style="font-size:38px">🤲 Arabic <b>du'a</b></span><span class="pill" style="font-size:38px">🎨 Illustrated</span></div>
+ <div class="a c" style="top:1110px;font:800 52px/1 'Baloo 2';color:#1b4d2c">Dolphin Series <span style="color:#e0861a">No. 10</span></div>
+ <div class="foot"><img src="img/emblem.png">Order on WhatsApp <b>0302 8478552</b></div>
+ <div class="grain"></div>
+</div>
+
+<!-- POST 4: teach + order -->
+<div class="ab post" id="post4">
+ <div class="day"></div>
+ <div class="rays" style="left:-260px;top:-400px;width:1600px;height:1600px"></div>
+ <img class="a" src="img/badge.png" style="left:70px;top:60px;width:260px;transform:rotate(-8deg)">
+ <div class="a" style="left:380px;top:90px;font:800 56px/1.05 'Baloo 2';color:#12384a">Teach your children<br><span style="color:#c98a06;font-size:74px">the power of du'a</span></div>
+ <img class="a mock" src="img/mock.png" style="left:660px;top:330px;width:370px;transform:rotate(5deg)">
+ <div class="a" style="left:70px;top:380px;width:560px">
+  <div class="tick"><i>✓</i>True story of a Sahabi</div>
+  <div class="tick"><i>✓</i>Trust in Allah, in every fear</div>
+  <div class="tick"><i>✓</i>Original Arabic du'a inside</div>
+  <div class="tick"><i>✓</i>For home, class &amp; madrasa</div>
+ </div>
+ <div class="a" style="left:70px;top:860px;font:800 40px/1.2 'Baloo 2';color:#12384a">by Moulana Ebrahim Muhammad</div>
+ <div class="a c" style="top:1000px"><span class="btn">ORDER NOW</span></div>
+ <div class="a c" style="top:1130px;font:800 36px/1 'Inter';color:#12384a">zamzampublishers.com.pk</div>
+ <div class="foot"><img src="img/emblem.png">WhatsApp <b>0302 8478552</b> <b>·</b> Delivery across Pakistan</div>
+ <div class="grain"></div>
+</div>
+
+<!-- STORY 1: quiz -->
+<div class="ab story" id="story1">
+ <div class="night"></div>
+ <img class="scn" src="img/scene.jpg" style="left:-420px;top:1100px;width:1900px;height:1000px;opacity:.9">
+ <div class="moon" style="left:780px;top:160px;width:160px;height:160px"></div>
+ <div class="a c" style="top:230px"><span class="pill" style="background:#ffd54f">QUICK QUIZ 🤔</span></div>
+ <div class="a c" style="top:420px;font:800 76px/1.12 'Baloo 2';padding:0 60px">The thief wanted his life!<br>What did <span class="y">Abu Mi'laq</span> ask for?</div>
+ <div class="opt" style="top:820px"><i>A</i>More money</div>
+ <div class="opt" style="top:1010px"><i>B</i>Time to pray</div>
+ <div class="opt" style="top:1200px"><i>C</i>To run away</div>
+ <div class="a c" style="top:1430px;font:700 46px/1.3 'Baloo 2';color:#cfe3f0">Tap your answer 👆<br>Find out in <b class="y">Facing the Spear</b></div>
+ <div class="grain"></div>
+</div>
+
+<!-- STORY 2: du'a of the day -->
+<div class="ab story" id="story2">
+ <div class="night" style="background:radial-gradient(100% 60% at 50% 40%,#2c5a6e,#0c1d30)"></div>
+ <div class="a" style="left:240px;top:-200px;width:600px;height:1500px;background:linear-gradient(180deg,rgba(255,250,220,.35),transparent);filter:blur(30px);clip-path:polygon(35% 0,65% 0,100% 100%,0 100%)"></div>
+ <svg class="spk" style="left:150px;top:300px;width:46px;height:46px"><use href="#sp"/></svg>
+ <svg class="spk" style="left:880px;top:420px;width:34px;height:34px"><use href="#sp"/></svg>
+ <svg class="spk" style="left:190px;top:1050px;width:30px;height:30px;opacity:.7"><use href="#sp"/></svg>
+ <div class="a c" style="top:250px"><span class="pill" style="background:#ffd54f">DU'A FOR DIFFICULT TIMES 🤲</span></div>
+ <div class="a c" style="top:520px;font:700 170px/1.3 'Amiri';color:#ffd54f;direction:rtl;text-shadow:0 0 50px rgba(255,213,79,.35)">يَا مُغِيثُ<br>أَغِثْنِي</div>
+ <div class="a c" style="top:1040px;font:800 64px/1 'Baloo 2';color:#cfe3f0">Ya Mughithu aghithni</div>
+ <div class="a c" style="top:1150px;font:800 110px/1 'Baloo 2'">"O Helper,<br>help me!"</div>
+ <div class="a c" style="top:1440px;font:600 44px/1.4 'Baloo 2';color:#cfe3f0;padding:0 120px">From the du'a of Sayyiduna Abu Mi'laq <span dir="rtl" style="unicode-bidi:isolate;font-family:Amiri;white-space:nowrap">رضي الله عنه</span> in <b style="color:#fff">Facing the Spear</b></div>
+ <div class="a c" style="top:1700px;font:700 40px/1 'Baloo 2';color:#ffd54f">Teach it to your little ones today ✨</div>
+ <div class="grain"></div>
+</div>
+
+<!-- STORY 3: book hero -->
+<div class="ab story" id="story3">
+ <div class="day"></div>
+ <div class="rays" style="left:-460px;top:-100px;width:2000px;height:2000px"></div>
+ <img class="a" src="img/badge.png" style="left:330px;top:150px;width:420px">
+ <img class="a mock" src="img/mock.png" style="left:230px;top:520px;width:620px">
+ <div class="a c ol" style="top:1440px;font:800 116px/1 'Baloo 2';white-space:nowrap">FACING THE SPEAR</div>
+ <div class="a c" style="top:1620px"><span class="pill" style="background:#ffd54f">A TRUE STORY</span></div>
+ <div class="a c" style="top:1750px;font:700 48px/1 'Baloo 2';color:#12384a">by Moulana Ebrahim Muhammad</div>
+ <div class="grain"></div>
+</div>
+
+<!-- STORY 4: order -->
+<div class="ab story" id="story4">
+ <div class="green"></div>
+ <div class="rays" style="left:-460px;top:-300px;width:2000px;height:2000px;opacity:.6"></div>
+ <div class="a c ol" style="top:160px;font:800 140px/1 'Baloo 2'">ORDER NOW</div>
+ <div class="a c" style="top:330px;font:800 56px/1 'Baloo 2';color:#1b4d2c">Facing the Spear · Dolphin Series No. 10</div>
+ <img class="a mock" src="img/mock.png" style="left:270px;top:460px;width:540px;transform:rotate(-4deg)">
+ <div class="a c" style="top:1300px"><span class="wa" style="font-size:56px;padding:22px 44px"><svg><use href="#wa"/></svg>0302 8478552</span></div>
+ <div class="a c" style="top:1450px;font:800 48px/1 'Inter';color:#1b4d2c">zamzampublishers.com.pk</div>
+ <div class="a c" style="top:1540px;font:700 42px/1 'Baloo 2';color:#1b4d2c">🚚 Delivery across Pakistan</div>
+ <div class="a" style="left:0;right:0;top:1700px;display:flex;justify-content:center;align-items:center;gap:24px;font:800 44px/1 'Inter';letter-spacing:4px;color:#1b4d2c"><img src="img/emblem.png" style="width:100px">ZAM ZAM PUBLISHERS</div>
+ <div class="grain"></div>
+</div>
+</body></html>
